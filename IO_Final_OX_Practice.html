@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Industrial Organization Final O/X Practice</title>
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['\\(', '\\)'], ['$', '$']] },
+      svg: { fontCache: 'global' }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+  <style>
+    :root {
+      --navy: #16324f;
+      --blue: #2563eb;
+      --gold: #b7791f;
+      --green: #047857;
+      --red: #b91c1c;
+      --ink: #172033;
+      --muted: #5d6b82;
+      --line: #d9e2ec;
+      --soft: #f6f9fc;
+      --soft-blue: #eef7ff;
+      --soft-gold: #fff8e6;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: #eef2f7;
+      color: var(--ink);
+      font-family: "Segoe UI", "Noto Sans KR", Arial, sans-serif;
+      line-height: 1.65;
+    }
+
+    main {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 34px 22px 70px;
+    }
+
+    header, section {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      box-shadow: 0 10px 30px rgba(22, 50, 79, 0.08);
+      padding: 26px;
+      margin-bottom: 20px;
+    }
+
+    h1, h2, h3 {
+      color: var(--navy);
+      line-height: 1.25;
+      margin: 0 0 12px;
+    }
+
+    h1 { font-size: 31px; }
+    h2 { font-size: 23px; border-bottom: 3px solid var(--blue); padding-bottom: 8px; }
+    h3 { font-size: 19px; margin-top: 18px; }
+
+    .kicker {
+      color: var(--blue);
+      font-weight: 900;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      font-size: 13px;
+      margin-bottom: 7px;
+    }
+
+    .subtitle, .note {
+      color: var(--muted);
+    }
+
+    .note {
+      background: var(--soft-blue);
+      border-left: 5px solid var(--blue);
+      border-radius: 12px;
+      padding: 13px 15px;
+      margin: 16px 0 0;
+    }
+
+    .warning {
+      background: var(--soft-gold);
+      border-left: 5px solid var(--gold);
+      border-radius: 12px;
+      padding: 13px 15px;
+      margin: 14px 0;
+    }
+
+    .toc {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 16px;
+    }
+
+    .toc a {
+      color: var(--navy);
+      background: #f8fafc;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 6px 11px;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 13px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0 18px;
+      overflow-wrap: anywhere;
+    }
+
+    th {
+      background: var(--navy);
+      color: #fff;
+      text-align: left;
+      padding: 10px 11px;
+      font-size: 14px;
+    }
+
+    td {
+      border: 1px solid var(--line);
+      padding: 10px 11px;
+      vertical-align: top;
+    }
+
+    tbody tr:nth-child(even) td { background: #fbfdff; }
+
+    .id {
+      width: 68px;
+      font-weight: 900;
+      color: var(--navy);
+      white-space: nowrap;
+    }
+
+    .choice {
+      width: 92px;
+      white-space: nowrap;
+      text-align: center;
+      font-weight: 900;
+      color: var(--muted);
+    }
+
+    .choice span {
+      display: inline-block;
+      border: 1px solid #b8c4d4;
+      border-radius: 8px;
+      min-width: 28px;
+      padding: 2px 6px;
+      margin: 0 2px;
+      background: #fff;
+    }
+
+    .answer-o {
+      color: var(--green);
+      font-weight: 900;
+    }
+
+    .answer-x {
+      color: var(--red);
+      font-weight: 900;
+    }
+
+    details {
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: #fbfdff;
+      padding: 12px 16px;
+      margin: 14px 0;
+    }
+
+    summary {
+      cursor: pointer;
+      font-weight: 900;
+      color: var(--navy);
+    }
+
+    .score-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .score-box {
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 12px;
+      background: #fff;
+    }
+
+    .score-box b { color: var(--navy); }
+
+    @media (max-width: 760px) {
+      main { padding: 22px 14px 50px; }
+      header, section { padding: 18px; }
+      .score-grid { grid-template-columns: 1fr; }
+      th, td { font-size: 14px; }
+    }
+
+    @media print {
+      body { background: #fff; font-size: 12px; }
+      main { max-width: none; padding: 0; }
+      header, section { box-shadow: none; break-inside: avoid; }
+      details { break-inside: auto; }
+      .toc { display: none; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="kicker">Practice Final - O/X Drill</div>
+    <h1>산업조직론 기말 O/X 예상문제</h1>
+    <div class="subtitle">중간고사 Practice Midterm의 Q1 형식을 참고한 기말 범위 O/X 연습지</div>
+    <div class="note">
+      중간고사 PDF의 O/X 파트처럼 짧은 진술을 보고 참/거짓을 판단하는 형식으로 만들었다. 실제 시험처럼 먼저 이유 없이 O/X만 고르고, 그 뒤 아래 정답표와 한 줄 해설을 확인하면 된다.
+    </div>
+    <div class="toc">
+      <a href="#price">가격차별</a>
+      <a href="#screening">메뉴가격</a>
+      <a href="#collusion">담합</a>
+      <a href="#wars">가격전쟁</a>
+      <a href="#merger">합병</a>
+      <a href="#entry">진입억지</a>
+      <a href="#vertical">수직관계</a>
+      <a href="#answers">정답표</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>실전 풀이 방식</h2>
+    <div class="warning">
+      시험장에서 O/X는 “대체로 맞는 말”이 아니라 “강의 모형에서 정확히 맞는 말”인지 판단해야 한다. 특히 항상, 반드시, never, always가 들어간 문장은 조심해서 본다.
+    </div>
+    <div class="score-grid">
+      <div class="score-box"><b>1회독</b><br>42개를 15분 안에 O/X만 표시한다.</div>
+      <div class="score-box"><b>2회독</b><br>X인 문장은 어느 단어가 틀렸는지 밑줄 친다.</div>
+      <div class="score-box"><b>3회독</b><br>해설을 보고 틀린 개념만 5시간 가이드로 돌아가 확인한다.</div>
+    </div>
+  </section>
+
+  <section id="price">
+    <h2>Q1. 가격차별과 Hotelling</h2>
+    <p class="note">Discuss whether the following statements are true or false. You do NOT need to explain the reason.</p>
+    <table>
+      <thead><tr><th>ID</th><th>Statement</th><th>O/X</th></tr></thead>
+      <tbody>
+        <tr><td class="id">PD-1</td><td>동일한 한계비용에서 3급 가격차별을 하는 독점기업은 더 비탄력적인 시장에 더 높은 가격을 부과하는 경향이 있다.</td><td class="choice"><span>O</span><span>X</span></td></tr>
+        <tr><td class="id">PD-2</td><td>3급 가격차별은 균일가격에 비해 항상 소비자잉여를 감소시킨다.</td><td class="choice"><span>O</span><span>X</span></td></tr>
+        <tr><td class="id">PD-3</td><td>균일가격 문제에서 어떤 시장의 수요가 0이 되는 가격이 있으면, 그 지점을 기준으로 구간을 나누어 후보 이윤을 비교해야 한다.</td><td class="choice"><span>O</span><span>X</span></td></tr>
+        <tr><td class="id">PD-4</td><td>HW6 Q1의 \(q_B=\max\{1/3-p_B,0\}\) 변형에서 균일가격 독점기업은 반드시 시장 B에도 판매한다.</td><td class="choice"><span>O</span><span>X</span></td></tr>
+        <tr><td class="id">PD-5</td><td>경쟁적 Hotelling 시장에서 소비자 그룹 정보가 더 세밀해지면, 기업 간 targeted competition이 강해져 이윤이 감소할 수 있다.</td><td class="choice"><span>O</span><span>X</span></td></tr>
+        <tr><td class="id">PD-6</td><td>Hotelling 기본식에서 기업 1의 가격 \(p_1\)이 올라가면 무차별 소비자 \(\hat{x}\)는 오른쪽, 즉 기업 2 쪽으로 이동한다.</td><td class="choice"><span>O</span><span>X</span></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="screening">
+    <h2>Q2. 메뉴가격, IC/IR, 정보지대</h2>
+    <p class="note">Discuss whether the following statements are true or false. You do NOT need to explain the reason.</p>
+    <table>
+      <thead><tr><th>ID</th><th>Statement</th><th>O/X</th></tr></thead>
+      <tbody>
+        <tr><td class="id">SC-1</td><td>IC 제약은 각 타입이 자신에게 설계된 계약을 선택하고 싶어 해야 한다는 조건이다.</td><td class="choice"><span>O</span><span>X</span></td></tr>
+        <tr><td class="id">SC-2</td><td>IR 제약은 판매자의 이윤이 0 이상이어야 한다는 조건이다.</td><td class="choice"><span>O</span><span>X</span></td></tr>
+        <tr><td class="id">SC-3</td><td>표준적인 두 타입 screening 문제에서는 낮은 타입의 IR과 높은 타입의 downward IC가 핵심적으로 binding된다.</td><td class="choice"><span>O</span><span>X</span></td></tr>
+        <tr><td class="id">SC-4</td><td>No distortion at the top은 가장 높은 타입의 수량은 first-best와 같고, 낮은 타입의 수량은 하향 왜곡될 수 있다는 뜻이다.</td><td class="choice"><span>O</span><span>X</span></td></tr>
+        <tr><td class="id">SC-5</td><td>정보지대는 판매자가 소비자 타입을 몰라서 소비자에게 남겨줘야 하는 추가 효용을 말한다.</td><td class="choice"><span>O</span><span>X</span></td></tr>
+        <tr><td class="id">SC-6</td><td>구매자가 계약을 수락한 뒤에야 자기 타입을 알게 되고 이후 이탈할 수 없다면, 판매자는 upfront fee를 통해 ex ante 정보지대를 회수할 수 있다.</td><td class="choice"><span>O</span><span>X</span></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="collusion">
+    <h2>Q3. 반복게임과 담합</h2>
+    <p class="note">Discuss whether the following statements are true or false. You do NOT need to explain the reason.</p>
+    <table>
+      <thead><tr><th>ID</th><th>Statement</th><th>O/X</th></tr></thead>
+      <tbody>
+        <tr><td class="id">CO-1</td><td>할인인자 \(\delta\)가 높을수록 미래 처벌의 현재가치가 커지므로 담합이 유지되기 쉬워진다.</td><td class="choice"><span>O</span><span>X</span></td></tr>
+        <tr><td class="id">CO-2</td><td>Grim trigger 전략에서는 배신 후 한 기간만 처벌하고 곧바로 담합으로 돌아간다.</td><td class="choice"><span>O</span><span>X</span></td></tr>
+        <tr><td class="id">CO-3</td><td>Cournot 담합에서 일탈이윤은 상대방이 담합수량을 그대로 생산한다고 놓고 내 최적수량을 고를 때의 이윤이다.</td><td class="choice"><span>O</span><span>X</span></td></tr>
+        <tr><td class="id">CO-4</td><td>정규화된 반복게임 표기에서는 담합 유지조건을 \(\pi_C \ge (1-\delta)\pi_D+\delta\pi_P\)처럼 쓸 수 있다.</td><td class="choice"><span>O</span><span>X</span></td></tr>
+        <tr><td class="id">CO-5</td><td>제품이 더 차별화될수록 담합은 반드시 더 어려워진다.</td><td class="choice"><span>O</span><span>X</span></td></tr>
+        <tr><td class="id">CO-6</td><td>미래 시장규모가 성장하면 미래 처벌손실이 커지므로 담합이 더 쉬워질 수 있다.</td><td class="choice"><span>O</span><span>X</span></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="wars">
+    <h2>Q4. 가격전쟁</h2>
+    <p class="note">Discuss whether the following statements are true or false. You do NOT need to explain the reason.</p>
+    <table>
+      <thead><tr><th>ID</th><th>Statement</th><th>O/X</th></tr></thead>
+      <tbody>
+        <tr><td class="id">PW-1</td><td>Rotemberg-Saloner 모형에서는 호황기에 배신유인이 커져 가격전쟁 또는 낮은 담합가격이 나타날 수 있다.</td><td class="choice"><span>O</span><span>X</span></td></tr>
+        <tr><td class="id">PW-2</td><td>Green-Porter 모형에서 가격전쟁은 기업들이 상대의 가격인하를 완벽하게 관찰하기 때문에 발생한다.</td><td class="choice"><span>O</span><span>X</span></td></tr>
+        <tr><td class="id">PW-3</td><td>RS 모형에서 완전담합가격이 지속 불가능하면, 호황 가격을 낮춰 일탈이득을 줄이는 second-best 담합가격을 선택할 수 있다.</td><td class="choice"><span>O</span><span>X</span></td></tr>
+        <tr><td class="id">PW-4</td><td>GP 모형에서는 실제 배신이 없었더라도 나쁜 수요충격 때문에 매출 0이 관찰되면 처벌이 시작될 수 있다.</td><td class="choice"><span>O</span><span>X</span></td></tr>
+        <tr><td class="id">PW-5</td><td>GP 모형에서 처벌기간 \(T\)는 길수록 항상 최적이다.</td><td class="choice"><span>O</span><span>X</span></td></tr>
+        <tr><td class="id">PW-6</td><td>나쁜 수요상태가 너무 자주 발생하면, 매출 0이라는 신호가 배신을 구분하는 데 덜 유용해진다.</td><td class="choice"><span>O</span><span>X</span></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="merger">
+    <h2>Q5. 수평합병과 보완재 합병</h2>
+    <p class="note">Discuss whether the following statements are true or false. You do NOT need to explain the reason.</p>
+    <table>
+      <thead><tr><th>ID</th><th>Statement</th><th>O/X</th></tr></thead>
+      <tbody>
+        <tr><td class="id">MG-1</td><td>수평합병은 같은 생산 또는 판매 단계에서 경쟁하던 기업들이 합치는 것이다.</td><td class="choice"><span>O</span><span>X</span></td></tr>
+        <tr><td class="id">MG-2</td><td>합병이 합병기업에게 이윤성이 있으면 소비자후생도 반드시 증가한다.</td><td class="choice"><span>O</span><span>X</span></td></tr>
+        <tr><td class="id">MG-3</td><td>선형 역수요에서 가격절편이 고정되어 있으면, 총수량 \(Q\)가 증가할수록 소비자잉여는 증가한다.</td><td class="choice"><span>O</span><span>X</span></td></tr>
+        <tr><td class="id">MG-4</td><td>동일비용 Cournot 4기업 시장에서 2개 기업 합병은 비용절감이 없어도 항상 합병기업에게 이윤성이 있다.</td><td class="choice"><span>O</span><span>X</span></td></tr>
+        <tr><td class="id">MG-5</td><td>합병 후 한계비용이 충분히 낮아지면, 합병으로 경쟁자는 줄어도 총수량이 증가할 수 있다.</td><td class="choice"><span>O</span><span>X</span></td></tr>
+        <tr><td class="id">MG-6</td><td>보완재 기업들이 합병하면 상대 상품 판매가 내 상품 수요를 늘리는 효과를 내부화하여 가격을 낮출 수 있다.</td><td class="choice"><span>O</span><span>X</span></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="entry">
+    <h2>Q6. 진입억지와 Limit Pricing</h2>
+    <p class="note">Discuss whether the following statements are true or false. You do NOT need to explain the reason.</p>
+    <table>
+      <thead><tr><th>ID</th><th>Statement</th><th>O/X</th></tr></thead>
+      <tbody>
+        <tr><td class="id">EN-1</td><td>Blockaded entry는 기존기업이 독점수량을 선택해도 잠재진입자가 들어오지 않는 경우를 말한다.</td><td class="choice"><span>O</span><span>X</span></td></tr>
+        <tr><td class="id">EN-2</td><td>Accommodation은 기존기업이 진입자의 이윤을 정확히 0으로 만들도록 수량을 왜곡하는 전략이다.</td><td class="choice"><span>O</span><span>X</span></td></tr>
+        <tr><td class="id">EN-3</td><td>Deterrence에서는 기존기업이 독점수량보다 많이 생산하여 가격을 낮추고 진입자의 이윤을 줄일 수 있다.</td><td class="choice"><span>O</span><span>X</span></td></tr>
+        <tr><td class="id">EN-4</td><td>진입억지가 가능하기만 하면 기존기업은 항상 accommodation보다 deterrence를 선택한다.</td><td class="choice"><span>O</span><span>X</span></td></tr>
+        <tr><td class="id">EN-5</td><td>진입비용 \(e\)가 높아질수록 blockaded entry가 발생하기 쉬워진다.</td><td class="choice"><span>O</span><span>X</span></td></tr>
+        <tr><td class="id">EN-6</td><td>HW10 Q1 모형에서 기존기업의 \(q_1\)이 커지면 진입자의 best response \(q_2=(a-q_1)/3\)는 감소한다.</td><td class="choice"><span>O</span><span>X</span></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="vertical">
+    <h2>Q7. 수직관계와 이중 마진화</h2>
+    <p class="note">Discuss whether the following statements are true or false. You do NOT need to explain the reason.</p>
+    <table>
+      <thead><tr><th>ID</th><th>Statement</th><th>O/X</th></tr></thead>
+      <tbody>
+        <tr><td class="id">VR-1</td><td>이중 마진화는 상류기업과 하류기업이 각각 마진을 붙여 최종가격이 수직통합 독점가격보다 높아지는 현상이다.</td><td class="choice"><span>O</span><span>X</span></td></tr>
+        <tr><td class="id">VR-2</td><td>선형 도매가격 계약에서 하류기업은 도매가격 \(w\)를 자신의 한계비용처럼 보고 최종가격이나 수량을 선택한다.</td><td class="choice"><span>O</span><span>X</span></td></tr>
+        <tr><td class="id">VR-3</td><td>단순 선형 도매가격만으로도 항상 first-best 수량을 구현하면서 상류기업이 모든 이윤을 회수할 수 있다.</td><td class="choice"><span>O</span><span>X</span></td></tr>
+        <tr><td class="id">VR-4</td><td>Two-part tariff는 단위가격 \(w\)와 고정요금 \(T\)를 함께 사용하여 효율적 수량과 이윤회수를 분리할 수 있다.</td><td class="choice"><span>O</span><span>X</span></td></tr>
+        <tr><td class="id">VR-5</td><td>하류기업들이 Cournot 경쟁을 하면 이중 마진화 문제는 항상 완전히 사라진다.</td><td class="choice"><span>O</span><span>X</span></td></tr>
+        <tr><td class="id">VR-6</td><td>수직통합이나 적절한 비선형 수직계약은 이중 마진화를 줄여 최종가격을 낮출 수 있다.</td><td class="choice"><span>O</span><span>X</span></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="answers">
+    <h2>정답 및 한 줄 해설</h2>
+    <details>
+      <summary>정답표 열기</summary>
+      <table>
+        <thead><tr><th>ID</th><th>정답</th><th>해설</th></tr></thead>
+        <tbody>
+          <tr><td class="id">PD-1</td><td class="answer-o">O</td><td>동일 MC에서는 Lerner rule에 따라 덜 탄력적인 시장일수록 높은 마크업을 붙인다.</td></tr>
+          <tr><td class="id">PD-2</td><td class="answer-x">X</td><td>균일가격에서 제외되던 시장이 가격차별로 열리면 소비자잉여가 증가할 수도 있다.</td></tr>
+          <tr><td class="id">PD-3</td><td class="answer-o">O</td><td>수요가 꺾이는 choke price를 기준으로 후보 이윤을 따로 비교해야 한다.</td></tr>
+          <tr><td class="id">PD-4</td><td class="answer-x">X</td><td>\(q_B=1/3-p_B\) 변형에서는 균일가격이 B를 버리고 A만 판매하는 것이 더 이로울 수 있다.</td></tr>
+          <tr><td class="id">PD-5</td><td class="answer-o">O</td><td>정보가 많아지면 독점에는 유리할 수 있지만 경쟁시장에서는 빼앗아 오기 경쟁이 강해질 수 있다.</td></tr>
+          <tr><td class="id">PD-6</td><td class="answer-x">X</td><td>\(\hat{x}=(\tau-p_1+p_2)/(2\tau)\)이므로 \(p_1\) 상승은 \(\hat{x}\)를 왼쪽, 즉 기업 1 쪽으로 이동시킨다.</td></tr>
+
+          <tr><td class="id">SC-1</td><td class="answer-o">O</td><td>IC는 각 타입이 자기 계약을 선택할 유인이 있다는 조건이다.</td></tr>
+          <tr><td class="id">SC-2</td><td class="answer-x">X</td><td>IR은 구매자 효용이 참여하지 않을 때보다 높아야 한다는 조건이다.</td></tr>
+          <tr><td class="id">SC-3</td><td class="answer-o">O</td><td>낮은 타입 IR과 높은 타입 downward IC를 binding으로 두는 것이 기본 구조다.</td></tr>
+          <tr><td class="id">SC-4</td><td class="answer-o">O</td><td>최고 타입은 first-best 수량, 그 아래 타입은 정보지대를 줄이기 위해 하향 왜곡된다.</td></tr>
+          <tr><td class="id">SC-5</td><td class="answer-o">O</td><td>정보지대는 사적정보 때문에 소비자에게 남겨줘야 하는 rent다.</td></tr>
+          <tr><td class="id">SC-6</td><td class="answer-o">O</td><td>타입을 알기 전 계약하고 이후 이탈할 수 없다면 기대 IR 하나만 남아 upfront fee로 회수 가능하다.</td></tr>
+
+          <tr><td class="id">CO-1</td><td class="answer-o">O</td><td>미래 처벌을 더 중요하게 볼수록 일탈이 덜 매력적이다.</td></tr>
+          <tr><td class="id">CO-2</td><td class="answer-x">X</td><td>Grim trigger는 한 번 배신하면 영원히 처벌하는 전략이다.</td></tr>
+          <tr><td class="id">CO-3</td><td class="answer-o">O</td><td>일탈자는 상대가 아직 담합수량을 지킨다고 보고 현재 최적반응을 고른다.</td></tr>
+          <tr><td class="id">CO-4</td><td class="answer-o">O</td><td>현재 담합이윤과 현재 일탈이윤, 미래 처벌가치를 같은 단위로 비교한 식이다.</td></tr>
+          <tr><td class="id">CO-5</td><td class="answer-x">X</td><td>강의의 차별화상품 Cournot 변형에서는 더 가까운 대체재일수록 담합이 더 어려워질 수 있다.</td></tr>
+          <tr><td class="id">CO-6</td><td class="answer-o">O</td><td>미래 시장이 크면 배신 후 잃는 미래 이윤도 커져 담합 유지가 쉬워질 수 있다.</td></tr>
+
+          <tr><td class="id">PW-1</td><td class="answer-o">O</td><td>RS에서는 호황일수록 한 번 배신해서 얻는 현재 이익이 커진다.</td></tr>
+          <tr><td class="id">PW-2</td><td class="answer-x">X</td><td>GP의 핵심은 상대 행동을 완벽히 관찰하지 못하고 나쁜 신호만 본다는 점이다.</td></tr>
+          <tr><td class="id">PW-3</td><td class="answer-o">O</td><td>호황 가격을 낮추면 일탈로 얻는 추가 이익이 작아진다.</td></tr>
+          <tr><td class="id">PW-4</td><td class="answer-o">O</td><td>불완전 관찰 때문에 실제 배신이 없어도 나쁜 수요충격이 처벌을 부를 수 있다.</td></tr>
+          <tr><td class="id">PW-5</td><td class="answer-x">X</td><td>긴 처벌은 강하지만 정상적인 불황에도 벌을 주는 비용이 커진다.</td></tr>
+          <tr><td class="id">PW-6</td><td class="answer-o">O</td><td>나쁜 수요가 흔하면 매출 0이 배신 신호인지 구분하기 어렵다.</td></tr>
+
+          <tr><td class="id">MG-1</td><td class="answer-o">O</td><td>수평합병은 같은 단계의 경쟁기업 간 합병이다.</td></tr>
+          <tr><td class="id">MG-2</td><td class="answer-x">X</td><td>기업에게 이로운 합병이어도 가격 상승과 수량 감소로 소비자후생은 줄 수 있다.</td></tr>
+          <tr><td class="id">MG-3</td><td class="answer-o">O</td><td>선형수요에서 \(CS=Q^2/2\) 꼴이므로 총수량 증가가 소비자잉여 증가로 이어진다.</td></tr>
+          <tr><td class="id">MG-4</td><td class="answer-x">X</td><td>Cournot merger paradox 때문에 작은 규모 합병은 비용절감 없이는 이윤성이 없을 수 있다.</td></tr>
+          <tr><td class="id">MG-5</td><td class="answer-o">O</td><td>시너지가 충분히 크면 시장지배력 효과보다 비용절감 효과가 커질 수 있다.</td></tr>
+          <tr><td class="id">MG-6</td><td class="answer-o">O</td><td>보완재 가격 인하는 서로의 수요를 늘리므로 합병 후 그 외부효과를 내부화한다.</td></tr>
+
+          <tr><td class="id">EN-1</td><td class="answer-o">O</td><td>독점수량만으로도 진입이 안 되면 entry is blockaded다.</td></tr>
+          <tr><td class="id">EN-2</td><td class="answer-x">X</td><td>진입자의 이윤을 0으로 만들도록 왜곡하는 것은 deterrence다.</td></tr>
+          <tr><td class="id">EN-3</td><td class="answer-o">O</td><td>기존기업이 많이 생산하면 잔여수요가 줄어 진입자의 수익성이 낮아진다.</td></tr>
+          <tr><td class="id">EN-4</td><td class="answer-x">X</td><td>억지 비용이 너무 크면 진입을 받아들이는 accommodation이 더 나을 수 있다.</td></tr>
+          <tr><td class="id">EN-5</td><td class="answer-o">O</td><td>고정 진입비용이 높을수록 진입자의 순이윤이 낮아진다.</td></tr>
+          <tr><td class="id">EN-6</td><td class="answer-o">O</td><td>기존기업 생산량 \(q_1\)이 커질수록 진입자의 잔여시장 \(a-q_1\)이 줄어든다.</td></tr>
+
+          <tr><td class="id">VR-1</td><td class="answer-o">O</td><td>상류와 하류가 각각 마크업을 붙이는 것이 double marginalization이다.</td></tr>
+          <tr><td class="id">VR-2</td><td class="answer-o">O</td><td>하류기업 입장에서는 도매가격 \(w\)가 단위당 비용처럼 작동한다.</td></tr>
+          <tr><td class="id">VR-3</td><td class="answer-x">X</td><td>단순 선형 도매가격은 수량 효율성과 이윤회수를 동시에 해결하기 어렵다.</td></tr>
+          <tr><td class="id">VR-4</td><td class="answer-o">O</td><td>\(w\)로 수량 유인을 맞추고 \(T\)로 이윤을 회수하는 것이 two-part tariff의 핵심이다.</td></tr>
+          <tr><td class="id">VR-5</td><td class="answer-x">X</td><td>하류 경쟁이 있어도 상류 마크업과 수직 외부효과가 남아 비효율이 지속될 수 있다.</td></tr>
+          <tr><td class="id">VR-6</td><td class="answer-o">O</td><td>수직통합 또는 비선형 계약은 중복 마진을 줄여 가격을 낮출 수 있다.</td></tr>
+        </tbody>
+      </table>
+    </details>
+  </section>
+</main>
+</body>
+</html>

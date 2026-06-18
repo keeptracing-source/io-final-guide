@@ -1,0 +1,2097 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>산업조직론 기말 5시간 필수 예제 가이드</title>
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true,
+        packages: {'[+]': ['ams']}
+      },
+      svg: { fontCache: 'global' },
+      options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'] }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+  <style>
+    :root {
+      --navy: #14375f;
+      --blue: #256fb6;
+      --teal: #00838b;
+      --gold: #8a6200;
+      --red: #9b1c1c;
+      --ink: #1f2933;
+      --muted: #627386;
+      --line: #d9e2ec;
+      --bg: #f7fafc;
+      --card: #ffffff;
+      --soft-blue: #eaf4ff;
+      --soft-teal: #e8f7f6;
+      --soft-gold: #fff4ce;
+      --soft-red: #fdecec;
+      --soft-gray: #f2f5f8;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--bg);
+      font-family: "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", Arial, sans-serif;
+      line-height: 1.72;
+      font-size: 16px;
+    }
+
+    .layout {
+      display: grid;
+      grid-template-columns: 280px minmax(0, 1fr);
+      max-width: 1280px;
+      margin: 0 auto;
+      background: var(--card);
+      min-height: 100vh;
+    }
+
+    nav {
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      overflow-y: auto;
+      border-right: 1px solid var(--line);
+      background: #fbfdff;
+      padding: 20px 16px;
+    }
+
+    nav h2 {
+      margin: 0 0 12px;
+      color: var(--navy);
+      font-size: 17px;
+    }
+
+    nav a {
+      display: block;
+      text-decoration: none;
+      color: #36495f;
+      border-radius: 8px;
+      padding: 6px 8px;
+      margin: 2px 0;
+      font-size: 13px;
+    }
+
+    nav a:hover {
+      background: var(--soft-blue);
+      color: var(--navy);
+      font-weight: 700;
+    }
+
+    nav .sub {
+      padding-left: 18px;
+      color: #627386;
+      font-size: 12.5px;
+    }
+
+    main {
+      padding: 34px 48px 80px;
+      min-width: 0;
+    }
+
+    header {
+      padding: 38px 0 28px;
+      border-bottom: 4px solid var(--navy);
+      margin-bottom: 24px;
+    }
+
+    header .kicker {
+      color: var(--teal);
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      font-size: 13px;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 6px 0 8px;
+      font-size: 34px;
+      line-height: 1.25;
+      color: var(--navy);
+    }
+
+    header .subtitle {
+      color: var(--blue);
+      font-weight: 800;
+      font-size: 19px;
+    }
+
+    header .meta {
+      margin-top: 12px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    section {
+      scroll-margin-top: 18px;
+      margin: 34px 0 46px;
+    }
+
+    h2 {
+      color: var(--navy);
+      margin: 0 0 14px;
+      font-size: 26px;
+      line-height: 1.35;
+    }
+
+    h2::before {
+      content: "";
+      display: inline-block;
+      width: 8px;
+      height: 28px;
+      background: var(--blue);
+      border-radius: 8px;
+      margin-right: 10px;
+      vertical-align: -5px;
+    }
+
+    h3 {
+      color: var(--blue);
+      margin: 24px 0 10px;
+      font-size: 20px;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 6px;
+    }
+
+    h4 {
+      color: var(--teal);
+      margin: 18px 0 8px;
+      font-size: 17px;
+    }
+
+    p { margin: 6px 0; }
+
+    ul, ol {
+      margin: 7px 0 12px;
+      padding-left: 24px;
+    }
+
+    li { margin: 4px 0; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0;
+      font-size: 14px;
+    }
+
+    th, td {
+      border: 1px solid var(--line);
+      padding: 9px 10px;
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--navy);
+      color: #fff;
+      text-align: left;
+    }
+
+    tr:nth-child(even) td { background: #fbfdff; }
+
+    .pill {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--soft-blue);
+      color: var(--navy);
+      font-weight: 800;
+      font-size: 12px;
+      margin-right: 4px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      box-shadow: 0 12px 28px rgba(20, 55, 95, 0.08);
+      padding: 22px 24px;
+      margin: 22px 0;
+    }
+
+    .card h3 {
+      margin-top: 0;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .source {
+      color: var(--muted);
+      font-size: 13px;
+      margin: -2px 0 12px;
+    }
+
+    .box {
+      border-left: 5px solid;
+      border-radius: 10px;
+      padding: 12px 14px;
+      margin: 14px 0;
+    }
+
+    .box strong:first-child {
+      margin-right: 6px;
+    }
+
+    .key { background: var(--soft-teal); border-color: var(--teal); }
+    .warn { background: var(--soft-gold); border-color: #d99a00; }
+    .danger { background: var(--soft-red); border-color: var(--red); }
+    .template { background: var(--soft-gray); border-color: #7b8794; }
+
+    .formula {
+      background: #f4f8ff;
+      border-left: 5px solid var(--blue);
+      border-radius: 9px;
+      padding: 11px 14px;
+      margin: 12px 0;
+      overflow-x: auto;
+      font-family: "Malgun Gothic", "Apple SD Gothic Neo", Arial, sans-serif;
+      font-size: 15px;
+    }
+
+    .formula-line {
+      margin: 5px 0;
+      min-height: 1.35em;
+    }
+
+    .formula-note {
+      color: #36495f;
+      font-weight: 700;
+      margin: 5px 0 2px;
+    }
+
+    .formula-label {
+      color: var(--navy);
+      font-weight: 800;
+      margin-right: 4px;
+    }
+
+    .formula-gap {
+      height: 8px;
+    }
+
+    .formula mjx-container {
+      margin: 0 !important;
+      overflow-x: auto;
+      overflow-y: hidden;
+      max-width: 100%;
+    }
+
+    .steps {
+      counter-reset: step;
+      padding-left: 0;
+      list-style: none;
+    }
+
+    .steps li {
+      counter-increment: step;
+      padding: 9px 0 9px 42px;
+      position: relative;
+      border-bottom: 1px dashed #edf2f7;
+    }
+
+    .steps li::before {
+      content: counter(step);
+      position: absolute;
+      left: 0;
+      top: 9px;
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: var(--blue);
+      color: #fff;
+      text-align: center;
+      font-weight: 800;
+      line-height: 26px;
+      font-size: 13px;
+    }
+
+    .timegrid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .timebox {
+      border: 1px solid var(--line);
+      background: #fff;
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+
+    .timebox b { color: var(--navy); }
+
+    .checklist label {
+      display: block;
+      padding: 8px 10px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      margin: 7px 0;
+      background: #fff;
+    }
+
+    .checklist input { margin-right: 8px; }
+
+    .problem-card {
+      background: #fffaf0;
+      border: 1px solid #f0d48a;
+      border-left: 5px solid var(--gold);
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin: 14px 0 18px;
+    }
+
+    .problem-card h4 {
+      margin-top: 0;
+      color: #7a5a00;
+    }
+
+    .problem-card .prompt {
+      font-weight: 800;
+      color: #473600;
+      margin-bottom: 10px;
+    }
+
+    .task-map {
+      margin-top: 10px;
+      font-size: 14px;
+    }
+
+    .task-map th { background: #7a5a00; }
+
+    .task-map td:first-child {
+      white-space: nowrap;
+      font-weight: 800;
+      color: var(--navy);
+    }
+
+    .terms-box {
+      background: #eef7ff;
+      border: 1px solid #b9ddff;
+      border-left: 5px solid var(--blue);
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin: 14px 0 18px;
+    }
+
+    .terms-box h4 {
+      margin-top: 0;
+      color: var(--navy);
+    }
+
+    .terms {
+      margin: 0;
+    }
+
+    .terms dt {
+      font-weight: 900;
+      color: var(--navy);
+      margin-top: 10px;
+    }
+
+    .terms dt:first-child { margin-top: 0; }
+
+    .terms dd {
+      margin: 4px 0 0 0;
+      color: #243b53;
+    }
+
+    .term-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: 14px;
+    }
+
+    details {
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 10px 14px;
+      background: #fbfdff;
+      margin: 12px 0;
+    }
+
+    summary {
+      cursor: pointer;
+      font-weight: 800;
+      color: var(--navy);
+    }
+
+    .mini {
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    .two {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: 16px;
+    }
+
+    footer {
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      padding-top: 18px;
+      font-size: 13px;
+      text-align: center;
+    }
+
+    @media (max-width: 960px) {
+      .layout { display: block; }
+      nav { display: none; }
+      main { padding: 22px 18px 60px; }
+      h1 { font-size: 27px; }
+      .timegrid, .two, .term-grid { grid-template-columns: 1fr; }
+    }
+
+    @media print {
+      body { background: #fff; font-size: 12px; }
+      .layout { display: block; max-width: none; }
+      nav { display: none; }
+      main { padding: 0; }
+      .card { box-shadow: none; break-inside: avoid; }
+      section { break-inside: auto; }
+      a { color: inherit; }
+    }
+  </style>
+</head>
+<body>
+<div class="layout">
+  <nav>
+    <h2>5시간용 목차</h2>
+    <a href="#top">처음</a>
+    <a href="#plan">5시간 계획</a>
+    <a href="#map">슬라이드-HW 매칭</a>
+    <a href="#terms">핵심 용어</a>
+    <a href="#patterns">공통 풀이 패턴</a>
+    <a href="#ex1">1. 독점 가격차별</a>
+    <a class="sub" href="#ex2">2. Hotelling 그룹가격</a>
+    <a href="#ex3">3. 메뉴가격</a>
+    <a href="#ex4">4. 담합 기준</a>
+    <a href="#ex5">5. 가격전쟁</a>
+    <a href="#ex6">6. 합병</a>
+    <a href="#ex7">7. 진입억지</a>
+    <a href="#ex8">8. 수직관계</a>
+    <a href="#last">마지막 20분</a>
+  </nav>
+
+  <main id="top">
+    <header>
+      <div class="kicker">Industrial Organization Final Sprint</div>
+      <h1>산업조직론 기말 5시간 필수 예제 가이드</h1>
+      <div class="subtitle">Slides 10-16과 HW6-10을 맞춘 최소 예제 중심 HTML</div>
+      <div class="meta">
+        목표: 모든 문제를 다 보는 것이 아니라, 시험에 나올 수 있는 문제 유형 8개를 손으로 재현할 수 있게 만드는 것.
+      </div>
+    </header>
+
+    <section id="plan">
+      <h2>5시간 사용법</h2>
+      <div class="box key">
+        <strong>전략</strong>
+        같은 계산을 반복하는 예제는 하나로 묶었다. 각 예제는 "목적함수 세우기 - FOC 또는 제약 풀기 - 비교하기" 순서로 끝난다.
+      </div>
+
+      <div class="timegrid">
+        <div class="timebox"><b>0:00-0:20</b><br>공통 패턴과 매칭표만 읽기. 어떤 HW가 어떤 강의인지 암기.</div>
+        <div class="timebox"><b>0:20-1:15</b><br>예제 1-2. 가격차별: 독점과 Hotelling. FOC와 구간 확인.</div>
+        <div class="timebox"><b>1:15-2:00</b><br>예제 3. 메뉴가격. IC, IR, 정보지대만 확실히.</div>
+        <div class="timebox"><b>2:00-2:40</b><br>예제 4. 담합 기준. 현재 일탈이득과 미래 처벌손실 비교.</div>
+        <div class="timebox"><b>2:40-3:10</b><br>예제 5. 가격전쟁. 호황 가격전쟁과 불황 뒤 처벌 구분.</div>
+        <div class="timebox"><b>3:10-4:00</b><br>예제 6. 합병. 비용절감이 이윤성과 소비자후생에 미치는 효과.</div>
+        <div class="timebox"><b>4:00-4:35</b><br>예제 7. 진입억지. blockade, deter, accommodate 구분.</div>
+        <div class="timebox"><b>4:35-4:55</b><br>예제 8. 수직관계. 이중 마진화와 two-part tariff.</div>
+        <div class="timebox"><b>4:55-5:00</b><br>마지막 체크리스트만 보고 멈추기.</div>
+      </div>
+
+      <div class="checklist">
+        <label><input type="checkbox">각 예제의 목적함수만 가리고 다시 쓸 수 있다.</label>
+        <label><input type="checkbox">FOC를 풀 때 "미분 = 0" 뒤에 구간 조건을 확인한다.</label>
+        <label><input type="checkbox">반복게임은 항상 협조이윤, 일탈이윤, 처벌이윤을 같은 단위로 비교한다.</label>
+        <label><input type="checkbox">합병과 진입 문제는 기업이익과 소비자후생을 분리해서 말한다.</label>
+      </div>
+    </section>
+
+    <section id="map">
+      <h2>슬라이드-HW 매칭표</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>강의</th>
+            <th>핵심 개념</th>
+            <th>대응 HW</th>
+            <th>5시간용 필수 예제</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Slides 10</td>
+            <td>1급, 2급, 3급 가격차별. 정보가 많아질 때 독점과 경쟁에서 효과가 달라짐.</td>
+            <td>HW6</td>
+            <td>예제 1: Purple Dream. 예제 2: Hotelling 그룹가격.</td>
+          </tr>
+          <tr>
+            <td>Slides 11</td>
+            <td>메뉴가격, screening, IC/IR, no distortion at the top.</td>
+            <td>HW7</td>
+            <td>예제 3: 3타입 메뉴가격과 정보지대.</td>
+          </tr>
+          <tr>
+            <td>Slides 12</td>
+            <td>무한 반복게임, grim-trigger, 가격담합, 수량담합, stick-and-carrot.</td>
+            <td>HW8</td>
+            <td>예제 4: Cournot 담합의 δ 기준.</td>
+          </tr>
+          <tr>
+            <td>Slides 13</td>
+            <td>가격전쟁. Rotemberg-Saloner, Green-Porter.</td>
+            <td>직접 HW 없음</td>
+            <td>예제 5: 호황 가격전쟁과 불완전 관찰 처벌.</td>
+          </tr>
+          <tr>
+            <td>Slides 14</td>
+            <td>수평합병, 80% rule, 시너지, 소비자후생.</td>
+            <td>HW9</td>
+            <td>예제 6: 4기업 Cournot 합병.</td>
+          </tr>
+          <tr>
+            <td>Slides 15</td>
+            <td>전략적 진입억지, limit pricing, signaling.</td>
+            <td>HW10 Q1</td>
+            <td>예제 7: 생산비용 q²/2인 진입모형.</td>
+          </tr>
+          <tr>
+            <td>Slides 16</td>
+            <td>이중 마진화, 비선형 가격, RPM.</td>
+            <td>HW10 Q2</td>
+            <td>예제 8: 상류 1개, 하류 Cournot 2개.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="terms">
+      <h2>핵심 용어를 먼저 풀어쓰기</h2>
+      <div class="terms-box">
+        <h4>가격차별과 정보</h4>
+        <dl class="terms">
+          <dt>가격차별 price discrimination</dt>
+          <dd>같은 상품이나 비슷한 상품을 소비자에 따라 다른 가격으로 파는 것. 핵심은 “비용이 달라서 가격이 다른가?”가 아니라 “소비자의 지불의사나 그룹 정보 때문에 가격이 다른가?”이다.</dd>
+          <dt>3급 가격차별 third-degree price discrimination</dt>
+          <dd>소비자를 관찰 가능한 그룹으로 나눈 뒤, 그룹마다 다른 가격을 매기는 방식이다. HW6 Q1의 시장 A와 시장 B가 바로 두 그룹이다. 그래서 균일가격은 \(p\) 하나로 풀고, 3급 가격차별은 \(p_A\), \(p_B\)를 따로 골라 \(\pi_A+\pi_B\)를 최대화한다.</dd>
+          <dt>1급, 2급, 3급 가격차별 차이</dt>
+          <dd>1급은 소비자 한 명 한 명의 지불의사를 완전히 알아 개인별 가격을 매기는 이상적인 경우다. 2급은 소비자가 직접 메뉴를 고르게 해서 타입이 드러나게 하는 방식이다. 3급은 학생/성인, 시장 A/B처럼 이미 보이는 그룹별로 가격을 다르게 매긴다.</dd>
+          <dt>소비자잉여 consumer surplus</dt>
+          <dd>소비자가 “낼 의향이 있던 최대 금액”에서 실제로 낸 가격을 뺀 이득이다. 선형수요에서는 가격선 위쪽 삼각형 넓이로 계산한다.</dd>
+        </dl>
+      </div>
+
+      <div class="term-grid">
+        <div class="terms-box">
+          <h4>게임과 동학</h4>
+          <dl class="terms">
+            <dt>Cournot 경쟁</dt>
+            <dd>기업들이 가격이 아니라 수량을 고르는 경쟁이다. 상대가 생산한 수량을 고려해 내 최적 수량을 고른다.</dd>
+            <dt>담합 collusion</dt>
+            <dd>기업들이 경쟁하지 않고 공동으로 가격이나 수량을 조절해 더 높은 이윤을 얻으려는 행동이다.</dd>
+            <dt>grim trigger</dt>
+            <dd>한 번이라도 배신하면 그 뒤로 영원히 경쟁균형으로 벌하는 반복게임 전략이다. 계산은 “지금 배신해서 더 버는 돈”과 “미래에 벌로 잃는 돈”을 비교한다.</dd>
+            <dt>할인인자 \(\delta\)</dt>
+            <dd>미래 이윤을 현재 얼마나 중요하게 보는지를 나타낸다. \(\delta\)가 클수록 미래 처벌이 무서워져 담합이 쉬워진다.</dd>
+          </dl>
+        </div>
+
+        <div class="terms-box">
+          <h4>시장구조와 계약</h4>
+          <dl class="terms">
+            <dt>수평합병 horizontal merger</dt>
+            <dd>같은 단계에서 경쟁하던 기업끼리 합치는 것. 예: 같은 상품을 파는 두 제조사가 하나가 되는 경우.</dd>
+            <dt>시너지 synergy</dt>
+            <dd>합병 후 비용이 내려가거나 효율성이 올라가는 효과다. 합병기업에는 좋을 수 있지만, 소비자후생까지 좋아지려면 비용절감이 충분히 커야 한다.</dd>
+            <dt>진입억지 entry deterrence</dt>
+            <dd>기존기업이 생산량, 가격, 투자 등을 조정해 잠재경쟁자가 들어오지 못하게 만드는 전략이다.</dd>
+            <dt>이중 마진화 double marginalization</dt>
+            <dd>상류기업이 도매가격에 마진을 붙이고, 하류기업이 소매가격에 또 마진을 붙여 최종가격이 지나치게 높아지는 현상이다.</dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section id="patterns">
+      <h2>공통 풀이 패턴 먼저 외우기</h2>
+      <div class="two">
+        <div class="box template">
+          <strong>이차식 최대화</strong>
+          <div class="formula mathjax-formula" data-raw="max_x (A - x)x = Ax - x²
+미분: A - 2x = 0
+따라서 x* = A/2, 최대값 = A²/4">
+<div class="formula-line">\(\max_{x} (A - x)x = Ax - x^2\)</div>
+<div class="formula-line"><span class="formula-label">미분:</span> \(A - 2x = 0\)</div>
+<div class="formula-note">따라서 x* = A/2, 최대값 = A²/4</div>
+</div>
+          수요와 Cournot 일탈 계산은 거의 전부 이 모양이다.
+        </div>
+        <div class="box template">
+          <strong>반복게임 일탈조건</strong>
+          <div class="formula mathjax-formula" data-raw="협조 생애이윤 ≥ (1-δ)·일탈현재이윤 + δ·처벌가치">
+<div class="formula-note">협조 생애이윤 ≥ (1-δ)·일탈현재이윤 + δ·처벌가치</div>
+</div>
+          현재 조금 더 버는 유혹이 미래 처벌손실보다 작으면 담합 가능.
+        </div>
+      </div>
+
+      <div class="box warn">
+        <strong>시험장에서 가장 많이 틀리는 지점</strong>
+        FOC 해가 가능한 구간 안에 있는지 반드시 확인한다. 예: Slides10의 N=3 가격차별에서 p3=1/2는 세 번째 그룹 [2/3,1] 밖이므로 답이 아니다.
+      </div>
+    </section>
+
+    <section id="ex1" class="card">
+      <h3>예제 1. 독점 가격차별: Purple Dream</h3>
+      <div class="source"><span class="pill">Slides 10</span><span class="pill">HW6 Q1</span> 독점의 균일가격 vs 3급 가격차별</div>
+
+      <div class="problem-card">
+        <h4>HW6 Q1 문제-풀이 매칭</h4>
+        <div class="prompt">문제: 시장 A와 B의 수요가 주어졌을 때, 균일가격과 3급 가격차별을 비교하고 소비자잉여가 어떻게 바뀌는지 설명한다.</div>
+        <table class="task-map">
+          <thead><tr><th>문항</th><th>문제가 묻는 것</th><th>이 예제에서 보는 곳</th></tr></thead>
+          <tbody>
+            <tr><td>Q1-(1)</td><td>두 시장에 같은 가격을 매길 때 최적 가격, 수량, 이윤</td><td><strong>1단계: 균일가격</strong>에서 구간을 둘로 나누어 비교</td></tr>
+            <tr><td>Q1-(2)</td><td>시장별로 다른 가격을 매길 때 최적 가격과 수량</td><td><strong>2단계: 3급 가격차별</strong></td></tr>
+            <tr><td>Q1-(3)</td><td>균일가격과 가격차별의 이윤 및 소비자잉여 비교</td><td><strong>3단계: 소비자잉여 비교</strong></td></tr>
+            <tr><td>Q1-(4)</td><td>가격차별이 항상 소비자에게 나쁜지, \(q_B=\max\{1/3-p_B,0\}\) 변형</td><td><strong>노란 변형 박스</strong>까지 보면 꼬리질문 3개가 모두 연결됨</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="terms-box">
+        <h4>용어 먼저: 3급 가격차별이 정확히 뭐냐면</h4>
+        <dl class="terms">
+          <dt>균일가격 uniform pricing</dt>
+          <dd>모든 시장에 같은 가격 \(p\)를 붙이는 방식이다. 이 예제에서는 시장 A와 B가 있어도 가격은 하나만 고른다.</dd>
+          <dt>3급 가격차별 third-degree price discrimination</dt>
+          <dd>시장을 관찰 가능한 그룹으로 나누고 그룹마다 다른 가격을 붙이는 방식이다. 여기서는 A시장에는 \(p_A\), B시장에는 \(p_B\)를 붙인다. 그래서 A의 이윤 \(p_Aq_A\)와 B의 이윤 \(p_Bq_B\)를 따로 최대화한 뒤 더한다.</dd>
+          <dt>왜 3급이라고 부르나?</dt>
+          <dd>소비자 개인별 가격을 완벽히 매기는 1급도 아니고, 메뉴를 고르게 해서 타입을 드러내는 2급도 아니다. 이미 보이는 그룹, 즉 시장 A/B별로 가격을 다르게 매기므로 3급이다.</dd>
+          <dt>시험에서 써야 할 한 문장</dt>
+          <dd>“3급 가격차별에서는 시장별 수요탄력성 또는 수요곡선이 다르므로, 독점기업은 각 시장의 한계수입과 한계비용을 따로 맞춘다.” 이 문제는 비용이 0이라 시장별 이윤 \(p_iq_i\)만 최대화하면 된다.</dd>
+        </dl>
+      </div>
+
+      <div class="box key">
+        <strong>이 예제로 커버되는 것</strong>
+        균일가격의 구간별 수요, 시장별 가격차별, 이윤과 소비자잉여 비교, "가격차별이 항상 소비자에게 나쁘다"는 오해.
+      </div>
+
+      <h4>문제 세팅</h4>
+      <div class="formula mathjax-formula" data-raw="시장 A: qA = max{1 - pA, 0}
+시장 B: qB = max{1/2 - pB, 0}
+생산비용과 운송비용은 0">
+<div class="formula-line"><span class="formula-label">시장 A:</span> \(q_{A} = \max{1 - p_{A}, 0}\)</div>
+<div class="formula-line"><span class="formula-label">시장 B:</span> \(q_{B} = \max{\frac{1}{2} - p_{B}, 0}\)</div>
+<div class="formula-note">생산비용과 운송비용은 0</div>
+</div>
+
+      <h4>풀이 로직</h4>
+      <ol class="steps">
+        <li>균일가격이면 A와 B에 같은 가격 p를 붙인다. 단, p가 1/2보다 작으면 두 시장 모두 사고, p가 1/2보다 크면 B는 안 산다.</li>
+        <li>따라서 수요를 두 구간으로 나누어 각각 이윤을 최대화한다.</li>
+        <li>3급 가격차별이면 시장 A, B를 따로 최적화한다.</li>
+        <li>소비자잉여는 선형수요의 삼각형 넓이로 계산한다.</li>
+      </ol>
+
+      <h4>1단계: 균일가격</h4>
+      <div class="formula mathjax-formula" data-raw="구간 1: 0 ≤ p ≤ 1/2
+q = qA + qB = (1-p) + (1/2-p) = 3/2 - 2p
+π(p) = p(3/2 - 2p) = (3/2)p - 2p²
+미분: 3/2 - 4p = 0
+p = 3/8
+π = (3/8)(3/4) = 9/32">
+<div class="formula-line"><span class="formula-label">구간 1:</span> \(0 \le  p \le  \frac{1}{2}\)</div>
+<div class="formula-line">\(q = q_{A} + q_{B} = (1-p) + (\frac{1}{2}-p) = \frac{3}{2} - 2p\)</div>
+<div class="formula-line">\(\pi(p) = p(\frac{3}{2} - 2p) = (\frac{3}{2})p - 2p^2\)</div>
+<div class="formula-line"><span class="formula-label">미분:</span> \(\frac{3}{2} - 4p = 0\)</div>
+<div class="formula-line">\(p = \frac{3}{8}\)</div>
+<div class="formula-line">\(\pi = (\frac{3}{8})(\frac{3}{4}) = \frac{9}{32}\)</div>
+</div>
+
+      <div class="formula mathjax-formula" data-raw="구간 2: 1/2 ≤ p ≤ 1
+B는 수요 0, A만 구매
+q = 1 - p
+π(p) = p(1-p)
+미분: 1 - 2p = 0
+p = 1/2
+π = 1/4 = 8/32">
+<div class="formula-line"><span class="formula-label">구간 2:</span> \(\frac{1}{2} \le  p \le  1\)</div>
+<div class="formula-note">B는 수요 0, A만 구매</div>
+<div class="formula-line">\(q = 1 - p\)</div>
+<div class="formula-line">\(\pi(p) = p(1-p)\)</div>
+<div class="formula-line"><span class="formula-label">미분:</span> \(1 - 2p = 0\)</div>
+<div class="formula-line">\(p = \frac{1}{2}\)</div>
+<div class="formula-line">\(\pi = \frac{1}{4} = \frac{8}{32}\)</div>
+</div>
+
+      <p>비교하면 9/32가 8/32보다 크므로 균일가격은 pᵘ=3/8이다.</p>
+      <div class="formula mathjax-formula" data-raw="qA(3/8)=1-3/8=5/8
+qB(3/8)=1/2-3/8=1/8">
+<div class="formula-line">\(q_{A}(\frac{3}{8})=1-\frac{3}{8}=\frac{5}{8}\)</div>
+<div class="formula-line">\(q_{B}(\frac{3}{8})=\frac{1}{2}-\frac{3}{8}=\frac{1}{8}\)</div>
+</div>
+
+      <h4>2단계: 3급 가격차별</h4>
+      <div class="formula mathjax-formula" data-raw="시장 A:
+πA = pA(1-pA)
+미분: 1 - 2pA = 0
+pA* = 1/2, qA* = 1/2
+
+시장 B:
+πB = pB(1/2-pB)
+미분: 1/2 - 2pB = 0
+pB* = 1/4, qB* = 1/4">
+<div class="formula-note">시장 A:</div>
+<div class="formula-line">\(\pi_{A} = p_{A}(1-p_{A})\)</div>
+<div class="formula-line"><span class="formula-label">미분:</span> \(1 - 2p_A = 0\)</div>
+<div class="formula-line">\(p_A^* = \frac{1}{2}, q_A^* = \frac{1}{2}\)</div>
+<div class="formula-gap"></div>
+<div class="formula-note">시장 B:</div>
+<div class="formula-line">\(\pi_{B} = p_{B}(\frac{1}{2}-p_{B})\)</div>
+<div class="formula-line"><span class="formula-label">미분:</span> \(\frac{1}{2} - 2p_B = 0\)</div>
+<div class="formula-line">\(p_B^* = \frac{1}{4}, q_B^* = \frac{1}{4}\)</div>
+</div>
+
+      <div class="formula mathjax-formula" data-raw="π_uniform = 9/32
+π_3rd = (1/2)(1/2) + (1/4)(1/4) = 1/4 + 1/16 = 10/32">
+<div class="formula-line">\(\pi_\mathrm{uniform} = \frac{9}{32}\)</div>
+<div class="formula-line">\(\pi_{\mathrm{3rd}} = (\frac{1}{2})(\frac{1}{2}) + (\frac{1}{4})(\frac{1}{4}) = \frac{1}{4} + \frac{1}{16} = \frac{10}{32}\)</div>
+</div>
+
+      <h4>3단계: 소비자잉여 비교</h4>
+      <p>선형수요에서 소비자잉여는 "가격 위 삼각형"이다.</p>
+      <div class="formula mathjax-formula" data-raw="CS_A(p) = (1/2)(1-p)²
+CS_B(p) = (1/2)(1/2-p)²">
+<div class="formula-line">\(\mathrm{C_{S}}_{A}(p) = (\frac{1}{2})(1-p)^2\)</div>
+<div class="formula-line">\(\mathrm{C_{S}}_{B}(p) = (\frac{1}{2})(\frac{1}{2}-p)^2\)</div>
+</div>
+
+      <div class="formula mathjax-formula" data-raw="균일가격:
+CS = (1/2)(5/8)² + (1/2)(1/8)²
+   = 25/128 + 1/128
+   = 26/128 = 13/64
+
+3급 가격차별:
+CS = (1/2)(1/2)² + (1/2)(1/4)²
+   = 1/8 + 1/32
+   = 5/32 = 10/64">
+<div class="formula-note">균일가격:</div>
+<div class="formula-line">\(C_{S} = (\frac{1}{2})(\frac{5}{8})^2 + (\frac{1}{2})(\frac{1}{8})^2\)</div>
+<div class="formula-line">\(= \frac{25}{128} + \frac{1}{128}\)</div>
+<div class="formula-line">\(= \frac{26}{128} = \frac{13}{64}\)</div>
+<div class="formula-gap"></div>
+<div class="formula-note">3급 가격차별:</div>
+<div class="formula-line">\(C_{S} = (\frac{1}{2})(\frac{1}{2})^2 + (\frac{1}{2})(\frac{1}{4})^2\)</div>
+<div class="formula-line">\(= \frac{1}{8} + \frac{1}{32}\)</div>
+<div class="formula-line">\(= \frac{5}{32} = \frac{10}{64}\)</div>
+</div>
+
+      <div class="box warn">
+        <strong>변형: qB = max{1/3 - pB, 0}</strong>
+        균일가격이면 B까지 같이 팔 때 최선은 p=1/3, 이윤 2/9이다. A만 팔면 p=1/2, 이윤 1/4이므로 균일가격은 B를 버린다. 반면 가격차별은 B에 pB=1/6을 붙여 시장을 연다. 그래서 가격차별이 소비자잉여를 늘릴 수도 있다.
+      </div>
+
+      <div class="box template">
+        <strong>시험장 템플릿</strong>
+        "균일가격은 수요가 꺾이는 지점에서 구간을 나누고, 각 구간의 후보 이윤을 비교한다. 가격차별은 시장별로 p(a-p)를 따로 풀고 더한다."
+      </div>
+    </section>
+
+    <section id="ex2" class="card">
+      <h3>예제 2. Hotelling 그룹가격</h3>
+      <div class="source"><span class="pill">Slides 10</span><span class="pill">HW6 Q2</span> 경쟁시장에서는 정보가 이윤을 줄일 수도 있음</div>
+
+      <div class="problem-card">
+        <h4>HW6 Q2 문제-풀이 매칭</h4>
+        <div class="prompt">문제: Hotelling 선분에서 기업들이 소비자 그룹을 관찰하고 그룹별 가격을 매길 때, 각 그룹의 균형가격과 어느 소비자가 기업 1에서 사는지를 구한다.</div>
+        <table class="task-map">
+          <thead><tr><th>문항</th><th>문제가 묻는 것</th><th>이 예제에서 보는 곳</th></tr></thead>
+          <tbody>
+            <tr><td>Q2-(1)</td><td>4개 동일 구간 \([0,1/4],\ldots,[3/4,1]\)의 가격과 기업 1 구매자</td><td>바로 아래 <strong>Q2-(1),(2) 빠른 대응표</strong></td></tr>
+            <tr><td>Q2-(2)</td><td>\(N=2k\)개 일반 구간으로 확장했을 때의 공식</td><td><strong>일반 공식</strong> 줄</td></tr>
+            <tr><td>Q2-(3)</td><td>비대칭 구간 \(A=[0,1/4]\), \(B=[1/4,1]\)에서 가격과 이윤</td><td><strong>비대칭 세그먼트</strong>부터 끝까지</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="terms-box">
+        <h4>용어 먼저: Hotelling에서 뭘 계산하는가</h4>
+        <dl class="terms">
+          <dt>Hotelling 모형</dt>
+          <dd>소비자가 선분 위에 고르게 놓여 있고, 기업은 선분의 양끝에 있는 모형이다. 소비자는 가격뿐 아니라 “가까운 곳에서 사는 편리함”도 고려한다.</dd>
+          <dt>교통비 \(\tau x\)</dt>
+          <dd>진짜 버스비라기보다, 내 취향 위치와 상품 위치가 멀어질 때 생기는 불편함을 돈으로 환산한 것이다. \(\tau\)가 클수록 가까운 기업을 더 선호한다.</dd>
+          <dt>무차별 소비자 \(\hat{x}\)</dt>
+          <dd>기업 1에서 사도 기업 2에서 사도 효용이 같은 소비자 위치다. \(\hat{x}\) 왼쪽은 기업 1, 오른쪽은 기업 2에서 사므로 시장점유율을 가르는 기준선이다.</dd>
+          <dt>그룹가격</dt>
+          <dd>기업이 소비자의 정확한 위치는 몰라도 “어느 구간에 속하는지”는 알고 그 구간별 가격을 다르게 매기는 것이다. 경쟁시장에서는 이 정보가 오히려 가격경쟁을 더 세게 만들 수 있다.</dd>
+        </dl>
+      </div>
+
+      <div class="box key">
+        <strong>이 예제의 역할</strong>
+        예제 1은 독점 가격차별이고, 예제 2는 경쟁하 가격차별이다. 정보가 많아지면 소비자별로 빼앗아 오려는 가격경쟁이 강해진다는 점이 핵심이다.
+      </div>
+
+      <details open>
+        <summary>HW6 Q2-(1),(2) 빠른 대응표</summary>
+        <p>4개 구간 문제는 “가장자리 구간은 가까운 기업이 사실상 독점, 가운데 구간은 둘이 진짜 경쟁”으로 외우면 계산이 덜 흔들린다.</p>
+        <table>
+          <thead><tr><th>구간</th><th>균형가격 \((p_1,p_2)\)</th><th>기업 1에서 사는 소비자</th></tr></thead>
+          <tbody>
+            <tr><td>\([0,1/4]\)</td><td>\((\tau/2,0)\)</td><td>구간 전체</td></tr>
+            <tr><td>\([1/4,1/2]\)</td><td>\((\tau/3,\tau/6)\)</td><td>\(x \le 5/12\)</td></tr>
+            <tr><td>\([1/2,3/4]\)</td><td>\((\tau/6,\tau/3)\)</td><td>\(x \le 7/12\)</td></tr>
+            <tr><td>\([3/4,1]\)</td><td>\((0,\tau/2)\)</td><td>없음</td></tr>
+          </tbody>
+        </table>
+        <div class="formula mathjax-formula">
+          <div class="formula-note">일반 \(N=2k\) 구간에서 내부 경쟁구간 \(m\)의 기억용 공식:</div>
+          <div class="formula-line">\(p_{1m}=\frac{\tau(2k-2m+4)}{6k}\)</div>
+          <div class="formula-line">\(p_{2m}=\frac{\tau(2m+2-2k)}{6k}\)</div>
+          <div class="formula-line">\(\hat{x}_m=\frac{2k+4m-2}{12k}\)</div>
+        </div>
+      </details>
+
+      <h4>기본식</h4>
+      <p>기업 1은 0, 기업 2는 1에 있다. 소비자 위치 x의 교통비는 τx 또는 τ(1-x)이다.</p>
+      <div class="formula mathjax-formula" data-raw="소비자 x가 기업 1과 2 사이에서 무차별:
+r - τx - p1 = r - τ(1-x) - p2
+정리:
+2τx = τ - p1 + p2
+x_hat = (τ - p1 + p2)/(2τ)">
+<div class="formula-note">소비자 x가 기업 1과 2 사이에서 무차별:</div>
+<div class="formula-line">\(r - \tau x - p_{1} = r - \tau(1-x) - p_{2}\)</div>
+<div class="formula-note">정리:</div>
+<div class="formula-line">\(2\tau x = \tau - p_{1} + p_{2}\)</div>
+<div class="formula-line">\(\hat{x} = (\tau - p_{1} + p_{2})/(2\tau)\)</div>
+</div>
+
+      <h4>비대칭 세그먼트: A=[0,1/4], B=[1/4,1]</h4>
+      <p>HW6 Q2(3)은 가장 시험형이다. A에서는 기업 1이 가까워서 전체를 가져가고, B에서는 둘이 경쟁한다.</p>
+
+      <h4>A 구간</h4>
+      <div class="formula mathjax-formula" data-raw="기업 2가 가격 0을 붙였다고 생각한다.
+A 전체를 기업 1이 가져가려면 가장 오른쪽 x=1/4 소비자도 기업 1을 선호해야 한다.
+
+r - τ(1/4) - p1 ≥ r - τ(3/4) - 0
+-τ/4 - p1 ≥ -3τ/4
+p1 ≤ τ/2
+
+따라서 기업 1은 p1A = τ/2를 붙이고 A 전체 1/4을 가져간다.
+π1A = (τ/2)(1/4)=τ/8">
+<div class="formula-note">기업 2가 가격 0을 붙였다고 생각한다.</div>
+<div class="formula-note">A 전체를 기업 1이 가져가려면 가장 오른쪽 x=1/4 소비자도 기업 1을 선호해야 한다.</div>
+<div class="formula-gap"></div>
+<div class="formula-line">\(r - \tau(\frac{1}{4}) - p_{1} \ge  r - \tau(\frac{3}{4}) - 0\)</div>
+<div class="formula-line">\(-\tau/4 - p_{1} \ge  -3\tau/4\)</div>
+<div class="formula-line">\(p_{1} \le  \tau/2\)</div>
+<div class="formula-gap"></div>
+<div class="formula-note">따라서 기업 1은 p1A = τ/2를 붙이고 A 전체 1/4을 가져간다.</div>
+<div class="formula-line">\(\pi_{1A} = (\tau/2)(\frac{1}{4})=\tau/8\)</div>
+</div>
+
+      <h4>B 구간</h4>
+      <p>이제 B=[1/4,1]에서는 내부 경쟁이다. 무차별점은 x_hat이고, 기업 1의 B 수요는 x_hat-1/4, 기업 2 수요는 1-x_hat이다.</p>
+      <div class="formula mathjax-formula" data-raw="π1B = p1B( x_hat - 1/4 )
+π2B = p2B( 1 - x_hat )
+x_hat = (τ - p1B + p2B)/(2τ)">
+<div class="formula-line">\(\pi_{1B} = p_{1B}( \hat{x} - \frac{1}{4} )\)</div>
+<div class="formula-line">\(\pi_{2B} = p_{2B}( 1 - \hat{x} )\)</div>
+<div class="formula-line">\(\hat{x} = (\tau - p_{1B} + p_{2B})/(2\tau)\)</div>
+</div>
+
+      <p>FOC를 풀면 HW 해설의 가격이 나온다.</p>
+      <div class="formula mathjax-formula" data-raw="p1B* = 2τ/3
+p2B* = 5τ/6
+x_hat = 7/12">
+<div class="formula-line">\(p_{1B}* = 2\tau/3\)</div>
+<div class="formula-line">\(p_{2B}* = 5\tau/6\)</div>
+<div class="formula-line">\(\hat{x} = \frac{7}{12}\)</div>
+</div>
+
+      <h4>이윤 계산</h4>
+      <div class="formula mathjax-formula" data-raw="기업 1:
+π1 = π1A + π1B
+   = τ/8 + (2τ/3)(7/12 - 1/4)
+   = τ/8 + (2τ/3)(4/12)
+   = τ/8 + 2τ/9
+   = 25τ/72
+
+기업 2:
+π2 = (5τ/6)(1 - 7/12)
+   = (5τ/6)(5/12)
+   = 25τ/72">
+<div class="formula-note">기업 1:</div>
+<div class="formula-line">\(\pi_{1} = \pi_{1A} + \pi_{1B}\)</div>
+<div class="formula-line">\(= \tau/8 + (2\tau/3)(\frac{7}{12} - \frac{1}{4})\)</div>
+<div class="formula-line">\(= \tau/8 + (2\tau/3)(\frac{4}{12})\)</div>
+<div class="formula-line">\(= \tau/8 + 2\tau/9\)</div>
+<div class="formula-line">\(= 25\tau/72\)</div>
+<div class="formula-gap"></div>
+<div class="formula-note">기업 2:</div>
+<div class="formula-line">\(\pi_{2} = (5\tau/6)(1 - \frac{7}{12})\)</div>
+<div class="formula-line">\(= (5\tau/6)(\frac{5}{12})\)</div>
+<div class="formula-line">\(= 25\tau/72\)</div>
+</div>
+
+      <div class="box template">
+        <strong>시험장 템플릿</strong>
+        "세그먼트가 주어지면 먼저 전체를 한 기업이 가져가는 가장자리인지, 둘 다 양의 수요를 얻는 내부 경쟁인지 확인한다. 내부 경쟁이면 x_hat을 쓰고, 가장자리면 끝점 소비자가 무차별이 되게 가격을 잡는다."
+      </div>
+    </section>
+
+    <section id="ex3" class="card">
+      <h3>예제 3. 메뉴 가격책정과 정보지대</h3>
+      <div class="source"><span class="pill">Slides 11</span><span class="pill">HW7</span> IC/IR과 no distortion at the top</div>
+
+      <div class="problem-card">
+        <h4>HW7 문제-풀이 매칭</h4>
+        <div class="prompt">문제: 판매자가 타입을 모르는 상황에서 품질 \(q_i\)와 지불액 \(T_i\) 메뉴를 설계하고, 어떤 제약이 binding인지와 정보지대가 왜 생기는지 설명한다.</div>
+        <table class="task-map">
+          <thead><tr><th>문항</th><th>문제가 묻는 것</th><th>이 예제에서 보는 곳</th></tr></thead>
+          <tbody>
+            <tr><td>Q1-(1)</td><td>세 타입 메뉴설계 문제를 목적함수와 IC/IR 제약으로 쓰기</td><td><strong>HW7 Q1 전체 전개</strong>의 seller's problem</td></tr>
+            <tr><td>Q1-(2)</td><td>높은 타입들의 IR은 왜 따로 볼 필요가 작은지</td><td><strong>꼬리질문 1: 왜 IR2, IR3를 무시?</strong></td></tr>
+            <tr><td>Q1-(3)</td><td>\(T_1,T_2,T_3\)를 \(q_1,q_2,q_3\)로 표현</td><td><strong>꼬리질문 2: binding 제약으로 가격 구하기</strong></td></tr>
+            <tr><td>Q1-(4)</td><td>정보지대와 수량왜곡, top type no distortion 설명</td><td><strong>꼬리질문 3: 해석</strong></td></tr>
+            <tr><td>Q2</td><td>구매 후 타입을 알게 되는 경우에도 정보지대가 남는지</td><td>하단 <strong>HW7 Q2 한 줄 답</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="terms-box">
+        <h4>용어 먼저: 메뉴가격은 제약식 문제다</h4>
+        <dl class="terms">
+          <dt>screening</dt>
+          <dd>판매자가 소비자 타입을 직접 보지 못할 때, 메뉴를 설계해서 소비자가 스스로 자기 타입에 맞는 선택을 하게 만드는 것이다.</dd>
+          <dt>IR, 참여제약</dt>
+          <dd>Individual Rationality. 소비자가 계약을 받아들였을 때 효용이 최소한 0 이상이어야 한다는 조건이다. 너무 비싸면 아예 안 산다.</dd>
+          <dt>IC, 유인양립제약</dt>
+          <dd>Incentive Compatibility. 각 타입이 자기에게 설계된 메뉴를 고르는 것이 다른 타입 메뉴를 흉내 내는 것보다 좋아야 한다는 조건이다.</dd>
+          <dt>정보지대 information rent</dt>
+          <dd>높은 타입이 낮은 타입인 척할 수 있기 때문에 판매자가 어쩔 수 없이 남겨줘야 하는 추가 효용이다. 이 rent를 줄이려고 낮은 타입의 품질을 일부러 낮춘다.</dd>
+          <dt>no distortion at the top</dt>
+          <dd>가장 높은 타입의 수량은 first-best와 같고, 그 아래 타입들의 수량만 하향 왜곡되는 성질이다.</dd>
+        </dl>
+      </div>
+
+      <div class="problem-card">
+        <h4>HW7 Q1 전체 전개: seller's problem을 이렇게 푼다</h4>
+        <div class="prompt">세 타입 \(\theta_1<\theta_2<\theta_3\), 확률 \(\beta_i=\Pr(\theta=\theta_i)\), 메뉴 \((q_i,T_i)\)를 판매자가 고른다. \(q_3\ge q_2\ge q_1\)이고, 문제의 단순화 가정상 극단 타입은 가장 먼 계약을 고르지 못한다고 둔다.</div>
+
+        <h4>Q1-(1) seller's problem 쓰기</h4>
+        <p>판매자의 수입은 소비자가 내는 \(T_i\), 비용은 \(cq_i\)이다. 타입 \(i\)가 올 확률이 \(\beta_i\)이므로 기대이윤을 최대화한다.</p>
+        <div class="formula mathjax-formula">
+          <div class="formula-line">\(\max_{\{q_i,T_i\}_{i=1}^3}\sum_{i=1}^{3}\beta_i(T_i-cq_i)\)</div>
+          <div class="formula-note">subject to participation constraints:</div>
+          <div class="formula-line">\(\theta_i v(q_i)-T_i\ge 0,\quad i=1,2,3\)</div>
+          <div class="formula-note">and adjacent incentive constraints:</div>
+          <div class="formula-line">\(\theta_i v(q_i)-T_i\ge \theta_i v(q_j)-T_j,\quad j=i-1 \text{ or } i+1\)</div>
+        </div>
+        <p>말로 쓰면, “각 타입은 참여하고 싶어야 하고(IR), 자기 타입 계약을 옆 타입 계약보다 더 좋아해야 한다(IC)”는 뜻이다.</p>
+
+        <h4>꼬리질문 1: 왜 \(IR_2,IR_3\)는 무시해도 되나?</h4>
+        <p>낮은 타입 \(\theta_1\)의 참여제약과 높은 타입의 IC가 성립하면, 높은 타입들은 최소한 낮은 타입 계약을 흉내 내도 0 이상을 얻을 수 있다.</p>
+        <div class="formula mathjax-formula">
+          <div class="formula-line">\(U_2(q_2,T_2)\ge \theta_2v(q_1)-T_1\ge \theta_1v(q_1)-T_1\ge 0\)</div>
+          <div class="formula-line">\(U_3(q_3,T_3)\ge \theta_3v(q_2)-T_2\ge \theta_2v(q_2)-T_2\ge 0\)</div>
+        </div>
+        <p>따라서 \(IR_1\)만 체크하면 \(IR_2,IR_3\)는 자동으로 따라온다. 그래서 seller's problem에서 높은 타입 IR을 지워도 된다.</p>
+
+        <h4>꼬리질문 2: binding 제약으로 \(T_1,T_2,T_3\) 구하기</h4>
+        <p>판매자는 가능한 한 \(T_i\)를 올리고 싶다. 그래서 남는 여유가 있으면 가격을 조금 올릴 수 있으므로, 해에서는 \(IR_1\)과 높은 타입들의 downward IC가 등호로 묶인다.</p>
+        <div class="box key">
+          <strong>IC 식이 왜 이렇게 생기나?</strong>
+          IC는 "이 타입이 자기 계약을 고르는 효용 ≥ 다른 계약을 고르는 효용"이라는 뜻이다. 타입 2는 자기 계약 \((q_2,T_2)\)와 타입 1 계약 \((q_1,T_1)\)을 비교한다. 그래서
+          \(\theta_2v(q_2)-T_2 \ge \theta_2v(q_1)-T_1\) 이다. 중요한 점은 오른쪽도 \(\theta_1\)이 아니라 \(\theta_2\)로 평가한다는 것. 타입 2가 타입 1 계약을 골라도, 그 계약에서 느끼는 품질 가치는 타입 2의 취향 \(\theta_2\)로 계산되기 때문이다.
+        </div>
+        <div class="formula mathjax-formula">
+          <div class="formula-note">타입 2가 타입 1 계약을 흉내 내지 않게 하는 조건:</div>
+          <div class="formula-line">\(\underbrace{\theta_2v(q_2)-T_2}_{\text{타입 2가 자기 계약을 고를 때}}\ge \underbrace{\theta_2v(q_1)-T_1}_{\text{타입 2가 타입 1 계약을 고를 때}}\)</div>
+          <div class="formula-note">타입 3이 타입 2 계약을 흉내 내지 않게 하는 조건:</div>
+          <div class="formula-line">\(\underbrace{\theta_3v(q_3)-T_3}_{\text{타입 3이 자기 계약을 고를 때}}\ge \underbrace{\theta_3v(q_2)-T_2}_{\text{타입 3이 타입 2 계약을 고를 때}}\)</div>
+        </div>
+        <p>그런데 최적해에서는 이 부등식이 보통 등식이 된다. 예를 들어 타입 2가 자기 계약을 타입 1 계약보다 훨씬 더 좋아하고 있다면, 판매자는 \(T_2\)를 조금 올려도 타입 2가 여전히 자기 계약을 고른다. 그러면 판매자 이윤이 증가한다. 따라서 더 이상 올릴 수 없는 지점, 즉 타입 2가 자기 계약과 타입 1 계약 사이에서 딱 무차별한 지점까지 \(T_2\)를 올린다. 그래서 \(IC_2\)가 등식이 된다. \(IC_3\)도 같은 논리다.</p>
+        <div class="formula mathjax-formula">
+          <div class="formula-note">binding constraints:</div>
+          <div class="formula-line">\(IR_1:\quad \theta_1v(q_1)-T_1=0\)</div>
+          <div class="formula-line">\(IC_2:\quad \theta_2v(q_2)-T_2=\theta_2v(q_1)-T_1\)</div>
+          <div class="formula-line">\(IC_3:\quad \theta_3v(q_3)-T_3=\theta_3v(q_2)-T_2\)</div>
+        </div>
+        <p>위 세 식을 한 줄씩 풀면 가격이 나온다. 여기서 핵심은 \(T_i\)를 왼쪽으로, 나머지를 오른쪽으로 옮기는 것이다.</p>
+
+        <h4>1단계: \(IR_1\)에서 \(T_1\) 구하기</h4>
+        <div class="formula mathjax-formula">
+          <div class="formula-line">\(\theta_1v(q_1)-T_1=0\)</div>
+          <div class="formula-line">\(\theta_1v(q_1)=T_1\)</div>
+          <div class="formula-line">\(T_1=\theta_1v(q_1)\)</div>
+        </div>
+        <p>낮은 타입은 딱 참여할 만큼만 효용을 남긴다. 그래서 \(U_1=\theta_1v(q_1)-T_1=0\)이다.</p>
+
+        <h4>2단계: \(IC_2\)에서 \(T_2\) 구하기</h4>
+        <div class="formula mathjax-formula">
+          <div class="formula-note">출발식:</div>
+          <div class="formula-line">\(\theta_2v(q_2)-T_2=\theta_2v(q_1)-T_1\)</div>
+          <div class="formula-note">양변에 \(T_2\)를 더한다:</div>
+          <div class="formula-line">\(\theta_2v(q_2)=\theta_2v(q_1)-T_1+T_2\)</div>
+          <div class="formula-note">양변에서 \(\theta_2v(q_1)\)을 뺀다:</div>
+          <div class="formula-line">\(\theta_2v(q_2)-\theta_2v(q_1)=-T_1+T_2\)</div>
+          <div class="formula-note">양변에 \(T_1\)을 더한다:</div>
+          <div class="formula-line">\(T_2=\theta_2v(q_2)-\theta_2v(q_1)+T_1\)</div>
+          <div class="formula-note">묶고 \(T_1=\theta_1v(q_1)\)을 대입한다:</div>
+          <div class="formula-line">\(T_2=\theta_2[v(q_2)-v(q_1)]+\theta_1v(q_1)\)</div>
+        </div>
+        <p>의미: 타입 2에게 \(T_2\)를 너무 높게 매기면 타입 2가 타입 1 계약 \((q_1,T_1)\)을 고른다. 그래서 타입 2가 바로 무차별해질 만큼만 \(T_2\)를 올린다.</p>
+
+        <h4>3단계: \(IC_3\)에서 \(T_3\) 구하기</h4>
+        <div class="formula mathjax-formula">
+          <div class="formula-note">출발식:</div>
+          <div class="formula-line">\(\theta_3v(q_3)-T_3=\theta_3v(q_2)-T_2\)</div>
+          <div class="formula-note">2단계와 똑같이 \(T_3\)를 정리한다:</div>
+          <div class="formula-line">\(T_3=\theta_3v(q_3)-\theta_3v(q_2)+T_2\)</div>
+          <div class="formula-line">\(T_3=\theta_3[v(q_3)-v(q_2)]+T_2\)</div>
+          <div class="formula-note">이제 2단계에서 구한 \(T_2\)를 통째로 대입한다:</div>
+          <div class="formula-line">\(T_3=\theta_3[v(q_3)-v(q_2)]+\theta_2[v(q_2)-v(q_1)]+\theta_1v(q_1)\)</div>
+        </div>
+        <p>의미: 타입 3에게 \(T_3\)를 너무 높게 매기면 타입 3이 타입 2 계약 \((q_2,T_2)\)을 고른다. 그래서 타입 3도 바로 무차별해질 만큼만 가격을 올린다.</p>
+
+        <h4>4단계: 그래서 소비자잉여 \(U_2,U_3\)가 어떻게 나오나</h4>
+        <p>타입별 소비자잉여는 \(U_i=\theta_i v(q_i)-T_i\)이다. 위에서 구한 \(T_i\)를 그대로 빼면 된다.</p>
+        <div class="formula mathjax-formula">
+          <div class="formula-note">타입 2:</div>
+          <div class="formula-line">\(U_2=\theta_2v(q_2)-T_2\)</div>
+          <div class="formula-line">\(=\theta_2v(q_2)-\{\theta_2[v(q_2)-v(q_1)]+\theta_1v(q_1)\}\)</div>
+          <div class="formula-line">\(=\theta_2v(q_2)-\theta_2v(q_2)+\theta_2v(q_1)-\theta_1v(q_1)\)</div>
+          <div class="formula-line">\(=(\theta_2-\theta_1)v(q_1)\)</div>
+          <div class="formula-gap"></div>
+          <div class="formula-note">타입 3:</div>
+          <div class="formula-line">\(U_3=\theta_3v(q_3)-T_3\)</div>
+          <div class="formula-line">\(=\theta_3v(q_3)-\{\theta_3[v(q_3)-v(q_2)]+\theta_2[v(q_2)-v(q_1)]+\theta_1v(q_1)\}\)</div>
+          <div class="formula-line">\(=\theta_3v(q_2)-\theta_2v(q_2)+\theta_2v(q_1)-\theta_1v(q_1)\)</div>
+          <div class="formula-line">\(=(\theta_3-\theta_2)v(q_2)+(\theta_2-\theta_1)v(q_1)\)</div>
+        </div>
+        <p>즉 타입이 높을수록 낮은 타입 계약을 흉내 낼 수 있는 선택지가 많아서 정보지대가 누적된다.</p>
+
+        <h4>꼬리질문 3: surplus, information rent, distortion 해석</h4>
+        <table class="task-map">
+          <thead><tr><th>타입</th><th>소비자 surplus</th><th>해석</th></tr></thead>
+          <tbody>
+            <tr><td>\(\theta_1\)</td><td>\(U_1=0\)</td><td>가장 낮은 타입의 잉여는 완전히 뺏긴다. full surplus extraction.</td></tr>
+            <tr><td>\(\theta_2\)</td><td>\(U_2=(\theta_2-\theta_1)v(q_1)\)</td><td>낮은 타입을 흉내 낼 수 있어서 정보지대를 받는다.</td></tr>
+            <tr><td>\(\theta_3\)</td><td>\(U_3=(\theta_3-\theta_2)v(q_2)+(\theta_2-\theta_1)v(q_1)\)</td><td>중간 타입과 낮은 타입을 흉내 낼 수 있어 정보지대가 누적된다.</td></tr>
+          </tbody>
+        </table>
+        <p>수량왜곡은 seller's objective에 \(T_i(q)\)를 대입하면 보인다. \(q_3\)는 rent를 키우는 항에 들어가지 않으므로 top type은 효율적이다. 반면 \(q_1,q_2\)가 커지면 높은 타입에게 줘야 할 정보지대도 커지므로 하향 왜곡된다.</p>
+        <div class="formula mathjax-formula">
+          <div class="formula-line">\(q_3:\quad \theta_3v'(q_3)=c \quad\Rightarrow\quad \text{efficient}\)</div>
+          <div class="formula-line">\(q_2:\quad \beta_2[\theta_2v'(q_2)-c]-\beta_3(\theta_3-\theta_2)v'(q_2)=0\)</div>
+          <div class="formula-line">\(q_1:\quad \beta_1[\theta_1v'(q_1)-c]-(\beta_2+\beta_3)(\theta_2-\theta_1)v'(q_1)=0\)</div>
+        </div>
+      </div>
+
+      <div class="box key">
+        <strong>핵심 한 줄</strong>
+        타입을 관찰할 수 없으면 높은 타입이 낮은 타입 메뉴를 흉내 낸다. 이를 막으려면 높은 타입에게 정보지대를 남기고, 낮은 타입의 수량을 줄인다.
+      </div>
+
+      <h4>두 타입 기본형</h4>
+      <div class="formula mathjax-formula" data-raw="구매자 효용: u(q,T,θ)=θv(q)-T
+판매자 이윤: T-cq
+θH &gt; θL,  β = Pr(θL)">
+<div class="formula-line"><span class="formula-label">구매자 효용:</span> \(u(q,T,\theta)=\theta v(q)-T\)</div>
+<div class="formula-line"><span class="formula-label">판매자 이윤:</span> \(T-cq\)</div>
+<div class="formula-line">\(\theta_{H} > \theta_{L},  \beta = \Pr(\theta_{L})\)</div>
+</div>
+
+      <h4>First-best: 타입을 볼 수 있을 때</h4>
+      <ol class="steps">
+        <li>판매자는 타입별로 계약 (qi, Ti)을 제시한다.</li>
+        <li>구매자가 막 참여할 정도까지 가격을 올린다. 즉 IR이 등호다.</li>
+        <li>그래서 Ti = θi v(qi).</li>
+        <li>판매자는 총잉여 θi v(qi)-cqi를 최대화한다.</li>
+      </ol>
+      <div class="formula mathjax-formula" data-raw="max_q θi v(qi)-cqi
+FOC: θi v&#x27;(qi) - c = 0
+따라서 θi v&#x27;(qi) = c">
+<div class="formula-line">\(\max_{q} \theta_{i} v(q_i)-cqi\)</div>
+<div class="formula-line"><span class="formula-label">FOC:</span> \(\theta_{i} v'(q_i) - c = 0\)</div>
+<div class="formula-line">\(\theta_i v'(q_i)=c\)</div>
+</div>
+
+      <h4>Second-best: 타입을 못 볼 때</h4>
+      <div class="formula mathjax-formula" data-raw="IC_H: θH v(qH)-TH ≥ θH v(qL)-TL
+IC_L: θL v(qL)-TL ≥ θL v(qH)-TH
+IR_H: θH v(qH)-TH ≥ 0
+IR_L: θL v(qL)-TL ≥ 0">
+<div class="formula-line"><span class="formula-label">IC_H:</span> \(\theta_{H} v(q_{H})-T_{H} \ge  \theta_{H} v(q_{L})-T_{L}\)</div>
+<div class="formula-line"><span class="formula-label">IC_L:</span> \(\theta_{L} v(q_{L})-T_{L} \ge  \theta_{L} v(q_{H})-T_{H}\)</div>
+<div class="formula-line"><span class="formula-label">IR_H:</span> \(\theta_{H} v(q_{H})-T_{H} \ge  0\)</div>
+<div class="formula-line"><span class="formula-label">IR_L:</span> \(\theta_{L} v(q_{L})-T_{L} \ge  0\)</div>
+</div>
+
+      <p>표준 결과는 IR_L과 IC_H가 binding이다.</p>
+      <div class="formula mathjax-formula" data-raw="IR_L 등호:
+TL = θL v(qL)
+
+IC_H 등호:
+θH v(qH)-TH = θH v(qL)-TL
+TH = θH v(qH) - θH v(qL) + TL
+TH = θH v(qH) - (θH-θL)v(qL)">
+<div class="formula-note">IR_L 등호:</div>
+<div class="formula-line">\(T_{L} = \theta_{L} v(q_{L})\)</div>
+<div class="formula-gap"></div>
+<div class="formula-note">IC_H 등호:</div>
+<div class="formula-line">\(\theta_{H} v(q_{H})-T_{H} = \theta_{H} v(q_{L})-T_{L}\)</div>
+<div class="formula-line">\(T_{H} = \theta_{H} v(q_{H}) - \theta_{H} v(q_{L}) + T_{L}\)</div>
+<div class="formula-line">\(T_{H} = \theta_{H} v(q_{H}) - (\theta_{H}-\theta_{L})v(q_{L})\)</div>
+</div>
+
+      <p>고타입의 정보지대는 다음이다.</p>
+      <div class="formula mathjax-formula" data-raw="UH = θH v(qH)-TH
+   = θH v(qH) - [θH v(qH)-(θH-θL)v(qL)]
+   = (θH-θL)v(qL) &gt; 0">
+<div class="formula-line">\(U_{H} = \theta_{H} v(q_{H})-T_{H}\)</div>
+<div class="formula-line">\(= \theta_{H} v(q_{H}) - [\theta_{H} v(q_{H})-(\theta_{H}-\theta_{L})v(q_{L})]\)</div>
+<div class="formula-line">\(= (\theta_{H}-\theta_{L})v(q_{L}) > 0\)</div>
+</div>
+
+      <h4>왜 낮은 타입 수량을 줄이나?</h4>
+      <p>판매자 목적함수에 T를 대입한다.</p>
+      <div class="formula mathjax-formula" data-raw="Π =
+β[θL v(qL)-c qL]
++ (1-β)[θH v(qH)-c qH - (θH-θL)v(qL)]">
+<div class="formula-line">\(Π =\)</div>
+<div class="formula-line">\(\beta[\theta_{L} v(q_{L})-c q_{L}]\)</div>
+<div class="formula-line">\(+ (1-\beta)[\theta_{H} v(q_{H})-c q_{H} - (\theta_{H}-\theta_{L})v(q_{L})]\)</div>
+</div>
+
+      <p>마지막 항 (θH-θL)v(qL)이 바로 고타입에게 줘야 하는 정보지대다. qL이 커질수록 고타입에게 남겨야 할 rent가 커진다. 그래서 qL을 first-best보다 줄인다.</p>
+
+      <div class="formula mathjax-formula" data-raw="qH FOC:
+(1-β)[θH v&#x27;(qH)-c]=0
+θH v&#x27;(qH)=c
+=&gt; 고타입은 first-best
+
+qL FOC:
+β[θL v&#x27;(qL)-c] - (1-β)(θH-θL)v&#x27;(qL)=0
+=&gt; qL은 하향 왜곡">
+<div class="formula-note">qH FOC:</div>
+<div class="formula-line">\((1-\beta)[\theta_{H} v'(q_{H})-c]=0\)</div>
+<div class="formula-line">\(\theta_{H} v'(q_{H})=c\)</div>
+<div class="formula-note">=&gt; 고타입은 first-best</div>
+<div class="formula-gap"></div>
+<div class="formula-note">qL FOC:</div>
+<div class="formula-line">\(\beta[\theta_{L} v'(q_{L})-c] - (1-\beta)(\theta_{H}-\theta_{L})v'(q_{L})=0\)</div>
+<div class="formula-note">=&gt; qL은 하향 왜곡</div>
+</div>
+
+      <h4>HW7: 세 타입으로 확장</h4>
+      <p>θ1&lt;θ2&lt;θ3이고 q3≥q2≥q1이다. 바로 아래 타입을 흉내 내는 IC가 핵심이다.</p>
+      <div class="formula mathjax-formula" data-raw="T1 = θ1 v(q1)
+
+T2 = θ2[v(q2)-v(q1)] + θ1 v(q1)
+
+T3 = θ3[v(q3)-v(q2)] + θ2[v(q2)-v(q1)] + θ1 v(q1)">
+<div class="formula-line">\(T_{1} = \theta_{1} v(q_{1})\)</div>
+<div class="formula-gap"></div>
+<div class="formula-line">\(T_{2} = \theta_{2}[v(q_{2})-v(q_{1})] + \theta_{1} v(q_{1})\)</div>
+<div class="formula-gap"></div>
+<div class="formula-line">\(T_{3} = \theta_{3}[v(q_{3})-v(q_{2})] + \theta_{2}[v(q_{2})-v(q_{1})] + \theta_{1} v(q_{1})\)</div>
+</div>
+
+      <div class="formula mathjax-formula" data-raw="U1 = 0
+U2 = (θ2-θ1)v(q1)
+U3 = (θ3-θ2)v(q2) + (θ2-θ1)v(q1)">
+<div class="formula-line">\(U_{1} = 0\)</div>
+<div class="formula-line">\(U_{2} = (\theta_{2}-\theta_{1})v(q_{1})\)</div>
+<div class="formula-line">\(U_{3} = (\theta_{3}-\theta_{2})v(q_{2}) + (\theta_{2}-\theta_{1})v(q_{1})\)</div>
+</div>
+
+      <div class="box warn">
+        <strong>HW7 Q2까지 한 문장으로</strong>
+        구매자가 타입을 계약 수락 후에 알게 되면 참여제약은 타입별 IR이 아니라 기대 IR 하나다. 판매자는 upfront fee로 기대 정보지대를 회수할 수 있으므로 ex ante 정보지대가 사라진다. 단, 타입 확인 후 다시 나갈 수 없어야 한다.
+      </div>
+
+      <details open>
+        <summary>HW7 Q2 상세: 타입을 나중에 알면 왜 정보지대가 사라지나?</summary>
+        <p>기존 screening 문제에서는 구매자가 자기 타입을 이미 알고 계약을 고른다. 그래서 높은 타입은 "나는 낮은 타입 계약을 고를 수도 있어"라고 위협할 수 있고, 판매자는 높은 타입에게 정보지대 \(U_H>0\)를 남겨줘야 한다.</p>
+        <p>하지만 Q2에서는 순서가 바뀐다. 구매자가 계약을 먼저 수락하고, 그 다음에 자기 타입을 알며, 그 뒤에 \(q\)를 고른다. 계약 수락 시점에는 구매자도 자기 타입을 모른다. 즉 판매자보다 더 많이 아는 private information이 없다.</p>
+
+        <h4>두 타입으로 검산</h4>
+        <p>\(\theta\in\{\theta_L,\theta_H\}\), \(\Pr(\theta_L)=\beta\)라고 하자. 판매자는 먼저 계약을 제시하고, 구매자는 타입을 모르는 상태에서 수락 여부를 결정한다.</p>
+        <div class="formula mathjax-formula">
+          <div class="formula-note">타입을 알기 전 참여제약은 타입별 IR이 아니라 기대 IR:</div>
+          <div class="formula-line">\(\beta U_L+(1-\beta)U_H\ge 0\)</div>
+        </div>
+        <p>판매자는 예를 들어 다음과 같은 계약을 제시할 수 있다.</p>
+        <div class="formula mathjax-formula">
+          <div class="formula-note">계약 구조:</div>
+          <div class="formula-line">\(\text{upfront fee }F\text{를 먼저 낸다.}\)</div>
+          <div class="formula-line">\(\text{타입을 알게 된 뒤 }q\text{를 고르고, 사용료 }cq\text{를 낸다.}\)</div>
+        </div>
+        <p>구매자가 타입 \(\theta_i\)를 알게 된 뒤에는 이미 \(F\)는 낸 돈이라 \(q\) 선택에는 영향을 주지 않는다. 따라서 그는 다음을 최대화한다.</p>
+        <div class="formula mathjax-formula">
+          <div class="formula-line">\(\max_q \theta_i v(q)-cq\)</div>
+          <div class="formula-line">\(\theta_i v'(q_i^*)=c\)</div>
+        </div>
+        <p>즉 모든 타입의 수량이 first-best가 된다. 이제 타입별 총잉여를 \(S_i=\theta_i v(q_i^*)-cq_i^*\)라고 쓰면, 구매자의 계약 수락 전 기대효용은 다음이다.</p>
+        <div class="formula mathjax-formula">
+          <div class="formula-line">\(\beta S_L+(1-\beta)S_H-F\)</div>
+        </div>
+        <p>판매자는 이 기대효용이 딱 0이 되도록 \(F\)를 정한다.</p>
+        <div class="formula mathjax-formula">
+          <div class="formula-line">\(F=\beta S_L+(1-\beta)S_H\)</div>
+          <div class="formula-line">\(\Rightarrow\quad \beta U_L+(1-\beta)U_H=0\)</div>
+        </div>
+        <p>결론: 타입별로 보면 어떤 상태에서는 구매자가 양의 효용을 얻을 수 있지만, 계약을 수락하는 시점의 기대효용은 0이다. 그래서 구매자는 사적정보를 이용해 seller에게 rent를 요구하지 못하고, ex ante information rent는 사라진다.</p>
+      </details>
+
+      <div class="box template">
+        <strong>시험장 템플릿</strong>
+        "낮은 타입 IR과 높은 타입 downward IC가 binding이다. top type은 효율적, 그 아래 타입들은 정보지대를 줄이기 위해 downward distortion."
+      </div>
+    </section>
+
+    <section id="ex4" class="card">
+      <h3>예제 4. 담합 지속 조건</h3>
+      <div class="source"><span class="pill">Slides 12</span><span class="pill">HW8 Q1</span> Cournot 담합의 δ 기준</div>
+
+      <div class="problem-card">
+        <h4>HW8 Q1 문제-풀이 매칭</h4>
+        <div class="prompt">문제: 두 기업 Cournot 시장에서 단발균형, 담합, 일탈이윤을 구한 뒤 grim trigger가 담합을 지탱하는 할인인자 조건을 찾는다.</div>
+        <table class="task-map">
+          <thead><tr><th>문항</th><th>문제가 묻는 것</th><th>이 예제에서 보는 곳</th></tr></thead>
+          <tbody>
+            <tr><td>Q1-(1)</td><td>단발 Cournot 균형과 독점/담합 수량 및 이윤</td><td><strong>1단계</strong>, <strong>2단계</strong></td></tr>
+            <tr><td>Q1-(2)</td><td>grim trigger 전략을 말로 설명</td><td>담합 중에는 \(q_i=60\), 일탈 뒤에는 영원히 Cournot \(q_i=80\)</td></tr>
+            <tr><td>Q1-(3)</td><td>담합이 유지되는 \(\delta\) 기준</td><td><strong>3단계</strong>, <strong>4단계</strong></td></tr>
+            <tr><td>Q1-(4)</td><td>차별화상품 \(P_i=260-q_i-bq_j\) 변형</td><td>바로 아래 <strong>차별화상품 변형 공식</strong></td></tr>
+            <tr><td>Q2</td><td>성장시장, 비대칭 몫, 할인인자가 다른 경우</td><td>하단 <strong>HW8 Q2 변형 공식</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="terms-box">
+        <h4>용어 먼저: 담합 조건은 유혹과 처벌의 비교</h4>
+        <dl class="terms">
+          <dt>단발 Cournot 균형</dt>
+          <dd>이번 한 번만 경쟁한다고 생각할 때의 수량균형이다. 반복게임에서 누군가 배신한 뒤 돌아가는 “처벌 상태”로 쓰인다.</dd>
+          <dt>담합수량</dt>
+          <dd>기업들이 하나의 독점기업처럼 총수량을 줄인 뒤 나눠 갖는 수량이다. 수량을 줄이면 가격이 올라가므로 기업 이윤이 커진다.</dd>
+          <dt>일탈이윤</dt>
+          <dd>상대가 담합수량을 지킨다고 믿고 나 혼자 더 많이 생산해서 이번 기에 더 버는 이윤이다. 담합을 깨고 싶은 현재 유혹이다.</dd>
+          <dt>grim trigger</dt>
+          <dd>배신이 한 번 관찰되면 그 뒤로 영원히 단발 Cournot 균형으로 돌아가는 처벌 전략이다.</dd>
+          <dt>할인인자 \(\delta\)</dt>
+          <dd>미래 이윤의 중요도다. \(\delta\)가 높으면 미래 처벌을 크게 보므로 담합이 유지되기 쉽다.</dd>
+        </dl>
+      </div>
+
+      <details open>
+        <summary>HW8 Q1-(4) 차별화상품 변형 공식</summary>
+        <p>시험에서는 단발균형 이윤, 담합 이윤, 일탈 이윤을 먼저 쓰고 같은 IC식을 적용하면 된다.</p>
+        <div class="formula mathjax-formula">
+          <div class="formula-line">\(\pi_N=\left(\frac{240}{2+b}\right)^2\)</div>
+          <div class="formula-line">\(\pi_C=\frac{14400}{1+b}\)</div>
+          <div class="formula-line">\(\pi_D=\left(\frac{60(2+b)}{1+b}\right)^2\)</div>
+          <div class="formula-line">\(\delta^*(b)=\frac{\pi_D-\pi_C}{\pi_D-\pi_N}=\frac{(b+2)^2}{b^2+8b+8}\)</div>
+          <div class="formula-note">\(b=1\)이면 기존 동질재 Cournot 결과 \(\delta^*=9/17\)로 돌아간다.</div>
+        </div>
+      </details>
+
+      <h4>문제 세팅</h4>
+      <div class="formula mathjax-formula" data-raw="P(Q)=260-Q
+MC=20
+두 기업이 수량경쟁
+무한 반복, 할인인자 δ">
+<div class="formula-line">\(P(Q)=260-Q\)</div>
+<div class="formula-line">\(MC=20\)</div>
+<div class="formula-note">두 기업이 수량경쟁</div>
+<div class="formula-note">무한 반복, 할인인자 δ</div>
+</div>
+
+      <h4>1단계: 단발 Cournot 균형</h4>
+      <p>순수요 절편은 260-20=240이다. 두 기업 Cournot에서 대칭수량은 A/3이다.</p>
+      <div class="formula mathjax-formula" data-raw="q1*=q2*=240/3=80
+P=260-160=100
+마진 P-MC = 100-20=80
+π_i = 80×80 = 6,400">
+<div class="formula-line">\(q_{1}*=q_{2}*=\frac{240}{3}=80\)</div>
+<div class="formula-line">\(P=260-160=100\)</div>
+<div class="formula-note">마진 P-MC = 100-20=80</div>
+<div class="formula-line">\(\pi_i = 80\times 80 = 6,400\)</div>
+</div>
+
+      <div class="box key">
+        <strong>여기서 6,400의 정체</strong>
+        6,400은 배신한 현재 기간 이윤이 아니라, 배신이 적발된 뒤 grim trigger 처벌로 영원히 돌아가는 단발 Cournot 균형의 기업당 1기간 이윤이다. 즉 미래 처벌 상태에서 매 기간 받는 이윤이다.
+      </div>
+
+      <h4>2단계: 독점수량을 둘이 나누는 담합</h4>
+      <div class="formula mathjax-formula" data-raw="독점 총수량:
+max_Q (260-Q-20)Q = (240-Q)Q
+미분: 240-2Q=0
+Q_M=120
+
+둘이 나누면 qi=60
+P=260-120=140
+마진=140-20=120
+π_collude per firm = 120×60 = 7,200">
+<div class="formula-note">독점 총수량:</div>
+<div class="formula-line">\(\max_{Q} (260-Q-20)Q = (240-Q)Q\)</div>
+<div class="formula-line"><span class="formula-label">미분:</span> \(240-2Q=0\)</div>
+<div class="formula-line">\(Q_M=120\)</div>
+<div class="formula-gap"></div>
+<div class="formula-note">둘이 나누면 \(q_i=60\)</div>
+<div class="formula-line">\(P=260-120=140\)</div>
+<div class="formula-note">마진=140-20=120</div>
+<div class="formula-line">\(\pi_\mathrm{collude} \text{per firm} = 120\times 60 = 7,200\)</div>
+</div>
+
+      <h4>3단계: 한 기업만 몰래 일탈</h4>
+      <p>상대가 60을 생산한다고 믿고, 나는 q를 고른다.</p>
+      <div class="formula mathjax-formula" data-raw="π_deviate(q) = (260 - q - 60 - 20)q
+              = (180-q)q
+미분: 180 - 2q = 0
+qD = 90
+πD = (180-90)90 = 8,100">
+<div class="formula-line">\(\pi_\mathrm{deviate}(q) = (260 - q - 60 - 20)q\)</div>
+<div class="formula-line">\(= (180-q)q\)</div>
+<div class="formula-line"><span class="formula-label">미분:</span> \(180 - 2q = 0\)</div>
+<div class="formula-line">\(q_{D} = 90\)</div>
+<div class="formula-line">\(\pi_{D} = (180-90)90 = 8,100\)</div>
+</div>
+
+      <h4>4단계: 일탈조건</h4>
+      <div class="formula mathjax-formula" data-raw="협조이윤 ≥ 현재 일탈이윤과 미래 처벌이윤
+7,200 ≥ (1-δ)8,100 + δ6,400
+
+오른쪽 정리:
+8,100 - 8,100δ + 6,400δ
+= 8,100 - 1,700δ
+
+7,200 ≥ 8,100 - 1,700δ
+1,700δ ≥ 900
+δ ≥ 900/1700 = 9/17">
+<div class="formula-note">협조이윤 ≥ 현재 일탈이윤과 미래 처벌이윤</div>
+<div class="formula-line">\(7,200 \ge  (1-\delta)8,100 + \delta\cdot 6,400\)</div>
+<div class="formula-gap"></div>
+<div class="formula-note">오른쪽 정리:</div>
+<div class="formula-line">\(8,100 - 8,100\delta + 6,400\delta\)</div>
+<div class="formula-line">\(= 8,100 - 1,700\delta\)</div>
+<div class="formula-gap"></div>
+<div class="formula-line">\(7,200 \ge  8,100 - 1,700\delta\)</div>
+<div class="formula-line">\(1,700\delta \ge  900\)</div>
+<div class="formula-line">\(\delta \ge  \frac{900}{1700} = \frac{9}{17}\)</div>
+</div>
+
+      <details>
+        <summary>HW8 Q2 변형 공식만 빠르게</summary>
+        <div class="formula mathjax-formula" data-raw="시장규모가 A^t로 성장:
+δ ≥ 1/(2A)
+A&gt;1이면 미래시장이 커져 담합 쉬움.
+
+담합 몫이 λ, 1-λ:
+작은 몫을 받는 firm 2의 조건: δ ≥ λ
+
+δ1&gt;δ2이고 λ를 조정할 수 있을 때:
+가능한 λ 범위 = [1-δ1, δ2]
+존재조건 = (δ1+δ2)/2 ≥ 1/2">
+<div class="formula-note">시장규모가 A^t로 성장:</div>
+<div class="formula-line">\(\delta \ge  1/(2A)\)</div>
+<div class="formula-note">A&gt;1이면 미래시장이 커져 담합 쉬움.</div>
+<div class="formula-gap"></div>
+<div class="formula-note">담합 몫이 λ, 1-λ:</div>
+<div class="formula-line"><span class="formula-label">작은 몫을 받는 firm 2의 조건:</span> \(\delta \ge  \lambda\)</div>
+<div class="formula-gap"></div>
+<div class="formula-note">δ1&gt;δ2이고 λ를 조정할 수 있을 때:</div>
+<div class="formula-note">가능한 λ 범위 = [1-δ1, δ2]</div>
+<div class="formula-note">존재조건 = (δ1+δ2)/2 ≥ 1/2</div>
+</div>
+      </details>
+
+      <div class="box template">
+        <strong>시험장 템플릿</strong>
+        "단발 NE 이윤, 담합 이윤, 일탈 이윤을 먼저 구한다. 그 다음 πC ≥ (1-δ)πD + δπNE를 풀면 된다."
+      </div>
+    </section>
+
+    <section id="ex5" class="card">
+      <h3>예제 5. 가격전쟁: 언제 가격을 낮추나?</h3>
+      <div class="source"><span class="pill">Slides 13</span> HW 직접 대응은 없지만 기말 핵심 개념</div>
+
+      <div class="problem-card">
+        <h4>Slides 13 예상문제-풀이 매칭</h4>
+        <div class="prompt">예상문제: 가격전쟁이 “호황”에 생기는 모형과 “불황/나쁜 신호” 뒤에 생기는 모형을 구분하고, 담합 유지 조건을 식으로 설명한다.</div>
+        <table class="task-map">
+          <thead><tr><th>구분</th><th>문제가 묻는 것</th><th>이 예제에서 보는 곳</th></tr></thead>
+          <tbody>
+            <tr><td>RS 모형</td><td>호황일수록 왜 가격을 낮추는지, \(\delta\) 기준은 무엇인지</td><td><strong>Rotemberg-Saloner 계산</strong></td></tr>
+            <tr><td>RS 응용</td><td>완전담합이 어려울 때 왜 second-best 가격을 낮추는지</td><td><strong>결론</strong> 박스</td></tr>
+            <tr><td>GP 모형</td><td>상대 행동을 직접 못 볼 때 왜 불황 뒤 가격전쟁이 생기는지</td><td><strong>Green-Porter 계산 구조</strong>와 시험 포인트</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="terms-box">
+        <h4>용어 먼저: 가격전쟁 두 모형의 차이</h4>
+        <dl class="terms">
+          <dt>가격전쟁 price war</dt>
+          <dd>기업들이 담합가격을 유지하지 못하고 가격을 크게 낮추는 상태다. 중요한 것은 “왜 지금 가격을 낮추는가”이다.</dd>
+          <dt>Rotemberg-Saloner 모형</dt>
+          <dd>수요가 높은 호황기에 배신하면 한 번에 가져갈 수 있는 이익이 커진다. 그래서 담합을 유지하려면 호황 때 가격을 일부러 낮춰 배신유인을 줄일 수 있다.</dd>
+          <dt>Green-Porter 모형</dt>
+          <dd>기업이 상대의 가격을 직접 보지 못하고 자기 판매량만 본다. 판매량이 0이면 진짜 불황일 수도 있지만 상대가 몰래 가격을 낮춘 것일 수도 있어, 신호가 나쁘면 처벌성 가격전쟁이 생긴다.</dd>
+          <dt>second-best 담합가격</dt>
+          <dd>완전담합가격을 유지하면 배신유인이 너무 클 때, 담합을 깨지 않도록 일부러 낮춘 가격이다. 최고로 좋은 가격은 아니지만 지속 가능한 가격이다.</dd>
+        </dl>
+      </div>
+
+      <table>
+        <thead>
+          <tr><th>모형</th><th>가격전쟁이 생기는 시점</th><th>이유</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Rotemberg-Saloner</td>
+            <td>호황</td>
+            <td>현재 시장이 커서 한 번 배신하면 많이 벌 수 있음.</td>
+          </tr>
+          <tr>
+            <td>Green-Porter</td>
+            <td>불황 또는 수요 0 관찰 뒤</td>
+            <td>상대의 가격인하를 직접 못 보고, 매출 0을 배신 신호로 오해할 수 있음.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h4>Rotemberg-Saloner 계산</h4>
+      <p>고수요 H에서는 수요가 2, 저수요 L에서는 수요가 1이고 각 확률은 1/2이다. 담합가격 p=1이면 기업 하나의 기대이윤은 다음이다.</p>
+      <div class="formula mathjax-formula" data-raw="H 상태: 전체수요 2를 둘이 나눔 =&gt; 기업당 1
+L 상태: 전체수요 1을 둘이 나눔 =&gt; 기업당 1/2
+
+기대이윤 V = (1/2)·1 + (1/2)·(1/2) = 3/4">
+<div class="formula-line"><span class="formula-label">H 상태:</span> \(전체수요 2를 둘이 나눔 \Rightarrow 기업당 1\)</div>
+<div class="formula-line"><span class="formula-label">L 상태:</span> \(전체수요 1을 둘이 나눔 \Rightarrow 기업당 \frac{1}{2}\)</div>
+<div class="formula-gap"></div>
+<div class="formula-note">기대이윤 V = (1/2)·1 + (1/2)·(1/2) = 3/4</div>
+</div>
+
+      <p>호황에서 배신하면 시장 전체 2를 가져갈 수 있다.</p>
+      <div class="formula mathjax-formula" data-raw="IC_H:
+(1-δ)·1 + δ·(3/4) ≥ (1-δ)·2
+
+1 - δ + 3δ/4 ≥ 2 - 2δ
+1 - δ/4 ≥ 2 - 2δ
+(7/4)δ ≥ 1
+δ ≥ 4/7">
+<div class="formula-note">IC_H:</div>
+<div class="formula-line">\((1-\delta)\cdot 1 + \delta\cdot (\frac{3}{4}) \ge  (1-\delta)\cdot 2\)</div>
+<div class="formula-gap"></div>
+<div class="formula-line">\(1 - \delta + 3\delta/4 \ge  2 - 2\delta\)</div>
+<div class="formula-line">\(1 - \delta/4 \ge  2 - 2\delta\)</div>
+<div class="formula-line">\((\frac{7}{4})\delta \ge  1\)</div>
+<div class="formula-line">\(\delta \ge  \frac{4}{7}\)</div>
+</div>
+
+      <p>불황에서는 배신해도 얻는 것이 작다.</p>
+      <div class="formula mathjax-formula" data-raw="IC_L:
+(1-δ)(1/2) + δ(3/4) ≥ (1-δ)·1
+δ ≥ 2/5">
+<div class="formula-note">IC_L:</div>
+<div class="formula-line">\((1-\delta)(\frac{1}{2}) + \delta(\frac{3}{4}) \ge  (1-\delta)\cdot 1\)</div>
+<div class="formula-line">\(\delta \ge  \frac{2}{5}\)</div>
+</div>
+
+      <div class="box key">
+        <strong>결론</strong>
+        호황의 IC가 더 빡빡하다. δ가 충분히 크지 않으면 호황가격을 일부러 낮춰 배신유인을 줄인다. 그래서 collusive price가 boom에서 내려갈 수 있다.
+      </div>
+
+      <h4>Green-Porter 계산 구조</h4>
+      <p>수요가 0일 확률이 α이다. 기업은 상대 가격을 못 보고 자기 매출만 본다. 매출 0이 관찰되면 T기간 가격 0으로 처벌한다.</p>
+      <div class="formula mathjax-formula" data-raw="담합기 가치:
+VG = (1-α)[(1-δ)πM/2 + δVG] + αδVB
+
+처벌기 가치:
+VB = δ^T VG
+
+일탈방지 조건:
+2δ(1-α) - δ^(T+1)(1-2α) ≥ 1">
+<div class="formula-note">담합기 가치:</div>
+<div class="formula-line">\(V_{G} = (1-\alpha)[(1-\delta)\pi_{M}/2 + \deltaVG] + \alpha\deltaVB\)</div>
+<div class="formula-gap"></div>
+<div class="formula-note">처벌기 가치:</div>
+<div class="formula-line">\(V_{B} = \delta^T V_{G}\)</div>
+<div class="formula-gap"></div>
+<div class="formula-note">일탈방지 조건:</div>
+<div class="formula-line">\(2\delta(1-\alpha) - \delta^{T+1}(1-2\alpha) \ge  1\)</div>
+</div>
+
+      <div class="box warn">
+        <strong>시험 포인트</strong>
+        T가 길면 처벌은 강하지만 정상적인 저수요에도 잘못 처벌하는 비용이 커진다. 그래서 조건을 만족하는 가장 작은 T가 최적이다. α≥1/2이면 저수요가 너무 흔해 유용한 신호가 되지 못한다.
+      </div>
+    </section>
+
+    <section id="ex6" class="card">
+      <h3>예제 6. Cournot 수평합병</h3>
+      <div class="source"><span class="pill">Slides 14</span><span class="pill">HW9</span> 합병 이윤성과 소비자후생 비교</div>
+
+      <div class="problem-card">
+        <h4>HW9 문제-풀이 매칭</h4>
+        <div class="prompt">문제: Cournot 시장에서 합병 전후 이윤과 소비자후생을 계산하고, 합병이 기업에게 이로운 조건과 소비자에게 이로운 조건이 같은지 비교한다.</div>
+        <table class="task-map">
+          <thead><tr><th>문항</th><th>문제가 묻는 것</th><th>이 예제에서 보는 곳</th></tr></thead>
+          <tbody>
+            <tr><td>Q1-(1)</td><td>4개 기업 Cournot 균형</td><td><strong>1단계: 합병 전 Cournot</strong></td></tr>
+            <tr><td>Q1-(2)</td><td>1,2 합병 후 합병기업이 무차별해지는 \(c_m\)</td><td><strong>2단계</strong>, <strong>3단계</strong></td></tr>
+            <tr><td>Q1-(3)</td><td>그 무차별 합병이 소비자후생을 높이는지</td><td><strong>4단계: 소비자후생</strong></td></tr>
+            <tr><td>Q1-(4)</td><td>소비자후생이 정확히 같아지는 \(c_m\)</td><td><strong>4단계</strong>의 \(Q\) 비교</td></tr>
+            <tr><td>Q1-(5),(6)</td><td>3개 기업 합병 \(c_n\), 합병규모별 유인 비교</td><td><strong>HW9의 나머지 핵심만</strong> 세부 박스</td></tr>
+            <tr><td>Q2</td><td>보완재 합병의 이윤성과 후생효과</td><td>하단 <strong>HW9의 나머지 핵심만</strong> 중 보완재 합병</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="terms-box">
+        <h4>용어 먼저: 합병 문제에서 비교하는 두 기준</h4>
+        <dl class="terms">
+          <dt>수평합병 horizontal merger</dt>
+          <dd>같은 시장에서 경쟁하던 기업들이 합치는 것이다. 경쟁자가 줄어 가격이 오를 수 있지만, 비용절감이 크면 총수량이 늘어 소비자에게도 좋을 수 있다.</dd>
+          <dt>합병 이윤성 profitability</dt>
+          <dd>합병기업의 합병 후 이윤이 합병 전 두 기업 이윤의 합보다 큰지를 보는 기준이다. 기업 입장에서 “합병할 유인이 있는가”를 묻는다.</dd>
+          <dt>소비자후생 consumer welfare</dt>
+          <dd>소비자잉여가 증가하는지 보는 기준이다. 선형수요에서는 총수량 \(Q\)가 커지면 소비자잉여도 커진다.</dd>
+          <dt>시너지 synergy</dt>
+          <dd>합병 후 한계비용이 \(c_m\)처럼 낮아지는 비용절감 효과다. 이윤성에 필요한 시너지보다 소비자후생 개선에 필요한 시너지가 더 클 수 있다.</dd>
+          <dt>보완재 complements</dt>
+          <dd>함께 쓰일수록 가치가 커지는 상품이다. 보완재 합병은 “내 가격 인하가 상대 상품 판매도 늘린다”는 효과를 내부화해 가격을 낮출 수 있다.</dd>
+        </dl>
+      </div>
+
+      <h4>문제 세팅</h4>
+      <div class="formula mathjax-formula" data-raw="4개 기업
+P(Q)=64-Q
+초기 MC=4
+기업 1과 2가 합병하고, 합병기업의 MC는 c_m">
+<div class="formula-note">4개 기업</div>
+<div class="formula-line">\(P(Q)=64-Q\)</div>
+<div class="formula-note">초기 MC=4</div>
+<div class="formula-note">기업 1과 2가 합병하고, 합병기업의 MC는 c_m</div>
+</div>
+
+      <h4>1단계: 합병 전 Cournot</h4>
+      <p>순수요 절편은 64-4=60이다. 4기업 Cournot에서 각 기업 수량은 A/(n+1)=60/5=12.</p>
+      <div class="formula mathjax-formula" data-raw="q_i*=12
+Q=48
+P=64-48=16
+마진 P-MC = 16-4=12
+π_i=12×12=144
+CS = Q²/2 = 48²/2 = 1,152">
+<div class="formula-line">\(q_i*=12\)</div>
+<div class="formula-line">\(Q=48\)</div>
+<div class="formula-line">\(P=64-48=16\)</div>
+<div class="formula-note">마진 P-MC = 16-4=12</div>
+<div class="formula-line">\(\pi_i=12\times 12=144\)</div>
+<div class="formula-line">\(C_S = \frac{Q^2}{2} = \frac{48^2}{2} = 1,152\)</div>
+</div>
+
+      <h4>2단계: 합병 후 수량 구하기</h4>
+      <p>합병기업 수량을 q_m, 외부기업 3과 4의 수량을 q_o라고 두자.</p>
+      <div class="formula mathjax-formula" data-raw="합병기업 이윤:
+π_m = (64 - q_m - 2q_o - c_m)q_m
+FOC: 64 - 2q_m - 2q_o - c_m = 0
+
+외부기업 이윤:
+π_o = (64 - q_m - q_o - q_o - 4)q_o
+    = (60 - q_m - 2q_o)q_o
+FOC: 60 - q_m - 3q_o = 0">
+<div class="formula-note">합병기업 이윤:</div>
+<div class="formula-line">\(\pi_m = (64 - q_m - 2q_o - c_m)q_m\)</div>
+<div class="formula-line"><span class="formula-label">FOC:</span> \(64 - 2q_m - 2q_o - c_m = 0\)</div>
+<div class="formula-gap"></div>
+<div class="formula-note">외부기업 이윤:</div>
+<div class="formula-line">\(\pi_o = (64 - q_m - q_o - q_o - 4)q_o\)</div>
+<div class="formula-line">\(= (60 - q_m - 2q_o)q_o\)</div>
+<div class="formula-line"><span class="formula-label">FOC:</span> \(60 - q_m - 3q_o = 0\)</div>
+</div>
+
+      <p>두 식을 연립한다.</p>
+      <div class="formula mathjax-formula" data-raw="외부기업 FOC에서:
+q_m = 60 - 3q_o
+
+합병기업 FOC에 대입:
+64 - 2(60 - 3q_o) - 2q_o - c_m = 0
+64 - 120 + 6q_o - 2q_o - c_m = 0
+4q_o = 56 + c_m
+q_o = 14 + c_m/4
+
+q_m = 60 - 3(14 + c_m/4)
+    = 18 - 3c_m/4">
+<div class="formula-note">외부기업 FOC에서:</div>
+<div class="formula-line">\(q_m = 60 - 3q_o\)</div>
+<div class="formula-gap"></div>
+<div class="formula-note">합병기업 FOC에 대입:</div>
+<div class="formula-line">\(64 - 2(60 - 3q_o) - 2q_o - c_m = 0\)</div>
+<div class="formula-line">\(64 - 120 + 6q_o - 2q_o - c_m = 0\)</div>
+<div class="formula-line">\(4q_o = 56 + c_m\)</div>
+<div class="formula-line">\(q_o = 14 + c_m/4\)</div>
+<div class="formula-gap"></div>
+<div class="formula-line">\(q_m = 60 - 3(14 + c_m/4)\)</div>
+<div class="formula-line">\(= 18 - 3c_m/4\)</div>
+</div>
+
+      <h4>3단계: 합병기업이 무차별인 c_m</h4>
+      <p>합병기업은 원래 기업 1,2의 이윤 합 2×144=288보다 많이 벌어야 한다. Cournot FOC에서는 마진이 자기 수량과 같아서 π_m=q_m²이다.</p>
+      <div class="formula mathjax-formula" data-raw="π_m = (18 - 3c_m/4)²
+무차별 조건:
+(18 - 3c_m/4)² = 288
+18 - 3c_m/4 = √288 = 12√2
+c_m = 24 - 16√2 ≈ 1.373">
+<div class="formula-line">\(\pi_m = (18 - 3c_m/4)^2\)</div>
+<div class="formula-note">무차별 조건:</div>
+<div class="formula-line">\((18 - 3c_m/4)^2 = 288\)</div>
+<div class="formula-line">\(18 - 3c_m/4 = \sqrt{288} = 12\sqrt{2}\)</div>
+<div class="formula-line">\(c_m = 24 - 16\sqrt{2} \approx 1.373\)</div>
+</div>
+
+      <h4>4단계: 소비자후생</h4>
+      <div class="formula mathjax-formula" data-raw="Q_after = q_m + 2q_o
+        = (18 - 3c_m/4) + 2(14 + c_m/4)
+        = 46 - c_m/4
+
+CS_after = Q_after²/2">
+<div class="formula-line">\(Q_\mathrm{after} = q_m + 2q_o\)</div>
+<div class="formula-line">\(= (18 - 3c_m/4) + 2(14 + c_m/4)\)</div>
+<div class="formula-line">\(= 46 - c_m/4\)</div>
+<div class="formula-gap"></div>
+<div class="formula-line">\(CS_{\mathrm{after}} = \frac{Q_{\mathrm{after}}^2}{2}\)</div>
+</div>
+
+      <p>c_m≈1.373이면 Q_after≈45.66이고 CS_after≈1,042.27이다. 이는 합병 전 CS=1,152보다 작다.</p>
+
+      <div class="box key">
+        <strong>결론</strong>
+        합병기업이 겨우 이익을 보는 수준의 시너지는 소비자에게 충분하지 않다. 이윤성 기준보다 소비자후생 기준이 더 빡빡하다.
+      </div>
+
+      <details>
+        <summary>HW9의 나머지 핵심만</summary>
+        <div class="formula mathjax-formula" data-raw="기업 1,2,3이 합병하면:
+q_n = (68 - 2c_n)/3
+q_4 = (56 + c_n)/3
+무차별 c_n ≈ 2.82
+
+보완재 합병:
+분리: q1=q2=1/3, p1=p2=2/3
+합병: q1=q2=1/2, p1=p2=1/2
+보완재는 상대 제품 판매가 내 제품 수요를 늘리므로 합병이 가격을 낮출 수 있다.">
+<div class="formula-note">기업 1,2,3이 합병하면:</div>
+<div class="formula-line">\(q_n = (68 - 2c_n)/3\)</div>
+<div class="formula-line">\(q_4 = (56 + c_n)/3\)</div>
+<div class="formula-note">무차별 c_n ≈ 2.82</div>
+<div class="formula-gap"></div>
+<div class="formula-note">보완재 합병:</div>
+<div class="formula-line"><span class="formula-label">분리:</span> \(q_{1}=q_{2}=\frac{1}{3}, p_{1}=p_{2}=\frac{2}{3}\)</div>
+<div class="formula-line"><span class="formula-label">합병:</span> \(q_{1}=q_{2}=\frac{1}{2}, p_{1}=p_{2}=\frac{1}{2}\)</div>
+<div class="formula-note">보완재는 상대 제품 판매가 내 제품 수요를 늘리므로 합병이 가격을 낮출 수 있다.</div>
+</div>
+      </details>
+    </section>
+
+    <section id="ex7" class="card">
+      <h3>예제 7. 진입억지: 생산비용 q²/2</h3>
+      <div class="source"><span class="pill">Slides 15</span><span class="pill">HW10 Q1</span> blockade, deterrence, accommodation</div>
+
+      <div class="problem-card">
+        <h4>HW10 Q1 문제-풀이 매칭</h4>
+        <div class="prompt">문제: 기존기업이 먼저 생산량을 정하고, 잠재진입자가 고정비 \(e\)를 내고 들어올지 결정할 때 blockade, deterrence, accommodation 구간을 찾는다.</div>
+        <table class="task-map">
+          <thead><tr><th>문항</th><th>문제가 묻는 것</th><th>이 예제에서 보는 곳</th></tr></thead>
+          <tbody>
+            <tr><td>Q1-(1)</td><td>진입을 막기 위해 아무 행동도 필요 없는 blockade 조건</td><td><strong>2단계: entry blockaded</strong></td></tr>
+            <tr><td>Q1-(2)</td><td>진입을 받아들일 때의 수량과 이윤</td><td><strong>3단계: accommodation</strong></td></tr>
+            <tr><td>Q1-(3)</td><td>진입억지를 위해 필요한 최소 \(q_1\)과 그때 기존기업 이윤</td><td><strong>4단계: deterrence</strong></td></tr>
+            <tr><td>Q1-(4)</td><td>\(e\) 값에 따라 accommodate/deter/blockade 구간 나누기</td><td><strong>5단계: 세 영역</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="terms-box">
+        <h4>용어 먼저: 진입억지의 세 상태</h4>
+        <dl class="terms">
+          <dt>잠재진입자 potential entrant</dt>
+          <dd>아직 시장에 들어오지는 않았지만, 들어오면 기존기업과 경쟁할 수 있는 기업이다. 이 문제에서는 진입비용 \(e\)를 내야 들어온다.</dd>
+          <dt>blockaded entry</dt>
+          <dd>기존기업이 독점수량을 그대로 골라도 진입자가 들어오지 못하는 상태다. 억지 행동이 필요 없으므로 가장 편한 경우다.</dd>
+          <dt>accommodation</dt>
+          <dd>진입을 막는 것이 너무 비싸서 기존기업이 진입을 받아들이고 경쟁하는 상태다.</dd>
+          <dt>deterrence</dt>
+          <dd>기존기업이 평소보다 많은 수량을 미리 생산해 가격을 낮추고, 진입자가 들어와도 이윤이 안 나게 만드는 상태다.</dd>
+          <dt>limit pricing</dt>
+          <dd>진입을 막기 위해 낮은 가격을 유도하는 전략이다. 이 문제에서는 가격을 직접 고르는 게 아니라 \(q_1\)을 크게 골라 가격을 낮춘다.</dd>
+        </dl>
+      </div>
+
+      <h4>문제 세팅</h4>
+      <div class="formula mathjax-formula" data-raw="P(q1,q2)=a-(q1+q2)
+C(qi)=qi²/2
+1단계: 기존기업이 q1 선택
+2단계: 진입자가 진입 여부 선택. 진입하면 비용 e를 내고 q2 선택.">
+<div class="formula-line">\(P(q_{1},q_{2})=a-(q_{1}+q_{2})\)</div>
+<div class="formula-line">\(C(q_i)=\frac{q_i^2}{2}\)</div>
+<div class="formula-note">1단계: 기존기업이 \(q_1\) 선택</div>
+<div class="formula-note">2단계: 진입자가 진입 여부 선택. 진입하면 비용 e를 내고 q2 선택.</div>
+</div>
+
+      <h4>1단계: 진입자의 best response</h4>
+      <p>q1이 주어졌을 때 진입자의 총이윤은 다음이다.</p>
+      <div class="formula mathjax-formula" data-raw="π2 = [a - q1 - q2]q2 - q2²/2 - e
+   = (a-q1)q2 - q2² - q2²/2 - e
+   = (a-q1)q2 - (3/2)q2² - e">
+<div class="formula-line">\(\pi_{2} = [a - q_{1} - q_{2}]q_{2} - \frac{q_2^2}{2} - e\)</div>
+<div class="formula-line">\(= (a-q_{1})q_{2} - q_{2}^2 - \frac{q_2^2}{2} - e\)</div>
+<div class="formula-line">\(= (a-q_{1})q_{2} - (\frac{3}{2})q_{2}^2 - e\)</div>
+</div>
+
+      <p>미분한다.</p>
+      <div class="formula mathjax-formula" data-raw="∂π2/∂q2 = (a-q1) - 3q2 = 0
+BR2(q1)= (a-q1)/3">
+<div class="formula-line">\(\partial \pi_{2}/\partial q_{2} = (a-q_{1}) - 3q2 = 0\)</div>
+<div class="formula-line">\(\mathrm{BR}_{2}(q_{1})= (a-q_{1})/3\)</div>
+</div>
+
+      <p>이때 진입자의 진입 전 gross profit은 이차식 최대값이다.</p>
+      <div class="formula mathjax-formula" data-raw="gross profit = (a-q1)²/6
+진입조건: (a-q1)²/6 - e ≥ 0">
+<div class="formula-line">\(\text{gross profit} = \frac{(a-q_{1})^2}{6}\)</div>
+<div class="formula-line"><span class="formula-label">진입조건:</span> \(\frac{(a-q_{1})^2}{6} - e \ge  0\)</div>
+</div>
+
+      <h4>2단계: entry blockaded</h4>
+      <p>기존기업이 독점수량만 골라도 진입이 안 되면 blockaded다.</p>
+      <div class="formula mathjax-formula" data-raw="기존기업 독점이윤:
+π1 = (a-q1)q1 - q1²/2
+   = aq1 - (3/2)q1²
+FOC: a - 3q1 = 0
+q1M = a/3">
+<div class="formula-note">기존기업 독점이윤:</div>
+<div class="formula-line">\(\pi_{1} = (a-q_{1})q_{1} - \frac{q_1^2}{2}\)</div>
+<div class="formula-line">\(= aq1 - (\frac{3}{2})q_{1}^2\)</div>
+<div class="formula-line"><span class="formula-label">FOC:</span> \(a - 3q1 = 0\)</div>
+<div class="formula-line">\(q_{1M} = a/3\)</div>
+</div>
+
+      <div class="formula mathjax-formula" data-raw="q1=a/3일 때 진입자 gross profit:
+(a-a/3)²/6
+= (2a/3)²/6
+= 4a²/9 / 6
+= 2a²/27
+
+따라서 e &gt; 2a²/27 이면 entry blockaded.">
+<div class="formula-note">\(q_1=a/3\)일 때 진입자 gross profit:</div>
+<div class="formula-line">\(\frac{(a-a/3)^2}{6}\)</div>
+<div class="formula-line">\(= \frac{(2a/3)^2}{6}\)</div>
+<div class="formula-line">\(= \frac{4a^2}{9}\cdot\frac{1}{6}\)</div>
+<div class="formula-line">\(= \frac{2a^2}{27}\)</div>
+<div class="formula-gap"></div>
+<div class="formula-note">따라서 e &gt; 2a²/27 이면 entry blockaded.</div>
+</div>
+
+      <h4>3단계: accommodation</h4>
+      <p>진입을 받아들일 때 기존기업은 q2=BR2(q1)을 예상하고 q1을 고른다.</p>
+      <div class="formula mathjax-formula" data-raw="q2 = (a-q1)/3
+P = a - q1 - q2
+  = a - q1 - (a-q1)/3
+  = 2(a-q1)/3
+
+π1 = Pq1 - q1²/2
+   = [2(a-q1)/3]q1 - q1²/2
+   = (2a/3)q1 - (7/6)q1²
+
+FOC: 2a/3 - (7/3)q1 = 0
+q1A = 2a/7
+q2A = (a-2a/7)/3 = 5a/21
+π1A = 2a²/21">
+<div class="formula-line">\(q_{2} = (a-q_{1})/3\)</div>
+<div class="formula-line">\(P = a - q_{1} - q_{2}\)</div>
+<div class="formula-line">\(= a - q_{1} - (a-q_{1})/3\)</div>
+<div class="formula-line">\(= 2(a-q_{1})/3\)</div>
+<div class="formula-gap"></div>
+<div class="formula-line">\(\pi_{1} = Pq_1 - \frac{q_1^2}{2}\)</div>
+<div class="formula-line">\(= \left[\frac{2(a-q_{1})}{3}\right]q_{1} - \frac{q_1^2}{2}\)</div>
+<div class="formula-line">\(= (2a/3)q_{1} - (\frac{7}{6})q_{1}^2\)</div>
+<div class="formula-gap"></div>
+<div class="formula-line"><span class="formula-label">FOC:</span> \(2a/3 - (\frac{7}{3})q_{1} = 0\)</div>
+<div class="formula-line">\(q_{1A} = 2a/7\)</div>
+<div class="formula-line">\(q_{2A} = (a-2a/7)/3 = 5a/21\)</div>
+<div class="formula-line">\(\pi_{1A} = \frac{2a^2}{21}\)</div>
+</div>
+
+      <h4>4단계: deterrence</h4>
+      <p>진입자가 막 0을 얻도록 q1을 높이면 최소 억지수량이 된다.</p>
+      <div class="formula mathjax-formula" data-raw="(a-q1)²/6 = e
+a - q1 = √(6e)
+q1D = a - √(6e)">
+<div class="formula-line">\(\frac{(a-q_{1})^2}{6} = e\)</div>
+<div class="formula-line">\(a - q_{1} = \sqrt{6e}\)</div>
+<div class="formula-line">\(q_{1D} = a - \sqrt{6e}\)</div>
+</div>
+
+      <p>진입을 막으면 기존기업은 독점으로 판다.</p>
+      <div class="formula mathjax-formula" data-raw="π1D = (a-q1D)q1D - (q1D)²/2
+     = 2a√(6e) - a²/2 - 9e">
+<div class="formula-line">\(\pi_{1D} = (a-q_{1D})q_{1D} - \frac{q_{1D}^2}{2}\)</div>
+<div class="formula-line">\(= 2a\sqrt{6e} - \frac{a^2}{2} - 9e\)</div>
+</div>
+
+      <h4>5단계: 세 영역</h4>
+      <div class="formula mathjax-formula" data-raw="Accommodate:
+e &lt; a²(31-4√21)/378
+
+Deter:
+a²(31-4√21)/378 &lt; e &lt; 2a²/27
+
+Blockade:
+e &gt; 2a²/27">
+<div class="formula-note">Accommodate:</div>
+<div class="formula-line">\(e < \frac{a^2(31-4\sqrt{21})}{378}\)</div>
+<div class="formula-gap"></div>
+<div class="formula-note">Deter:</div>
+<div class="formula-line">\(\frac{a^2(31-4\sqrt{21})}{378} < e < \frac{2a^2}{27}\)</div>
+<div class="formula-gap"></div>
+<div class="formula-note">Blockade:</div>
+<div class="formula-line">\(e > \frac{2a^2}{27}\)</div>
+</div>
+
+      <div class="box template">
+        <strong>시험장 템플릿</strong>
+        "진입 문제는 먼저 진입자의 최대이윤을 구한다. 그 값이 e보다 작으면 진입이 안 된다. 기존기업은 독점수량으로도 막히는지, 아니면 q를 왜곡해야 막히는지 비교한다."
+      </div>
+    </section>
+
+    <section id="ex8" class="card">
+      <h3>예제 8. 수직관계와 이중 마진화</h3>
+      <div class="source"><span class="pill">Slides 16</span><span class="pill">HW10 Q2</span> 선형 도매가격의 비효율</div>
+
+      <div class="problem-card">
+        <h4>HW10 Q2 문제-풀이 매칭</h4>
+        <div class="prompt">문제: 상류 독점기업과 여러 하류기업이 있을 때, first-best와 선형 도매가격 균형을 비교해 이중 마진화와 수직계약의 역할을 설명한다.</div>
+        <table class="task-map">
+          <thead><tr><th>문항</th><th>문제가 묻는 것</th><th>이 예제에서 보는 곳</th></tr></thead>
+          <tbody>
+            <tr><td>Q2-(1)</td><td>통합기업의 first-best 대칭 수량과 가격</td><td><strong>HW10 Q2: 하류 Cournot 2개</strong>의 first-best 계산</td></tr>
+            <tr><td>Q2-(2)</td><td>도매가격 \(w\)가 주어졌을 때 하류기업들의 수량</td><td><strong>w가 주어졌을 때 하류기업 i의 문제</strong>와 BR 연립</td></tr>
+            <tr><td>Q2-(3)</td><td>상류기업의 최적 \(w^*\)</td><td><strong>상류는 \(w_Aq_A+w_Bq_B\)를 최대화</strong>하는 부분</td></tr>
+            <tr><td>Q2-(4)</td><td>균형 수량과 최종가격</td><td>\(q_A=q_B=1/6,\ Q=1/3,\ P=2/3\) 공식 블록</td></tr>
+            <tr><td>Q2-(5)</td><td>first-best와 비교하고 비효율을 해석</td><td><strong>비교</strong>와 <strong>해결책</strong> 박스</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="terms-box">
+        <h4>용어 먼저: 수직관계와 이중 마진화</h4>
+        <dl class="terms">
+          <dt>수직관계 vertical relation</dt>
+          <dd>생산·유통 단계가 다른 기업들의 관계다. 예: 상류 제조사가 하류 소매상에게 물건을 넘기고, 소매상이 최종소비자에게 판다.</dd>
+          <dt>상류기업 upstream firm</dt>
+          <dd>중간재나 도매상품을 공급하는 기업이다. 이 예제에서는 도매가격 \(w\)를 정한다.</dd>
+          <dt>하류기업 downstream firm</dt>
+          <dd>상류기업에게서 사서 소비자에게 파는 기업이다. \(w\)를 자신의 한계비용처럼 보고 최종가격이나 수량을 고른다.</dd>
+          <dt>이중 마진화 double marginalization</dt>
+          <dd>상류가 한 번 마진을 붙이고 하류가 또 마진을 붙여 최종가격이 수직통합보다 높아지는 현상이다.</dd>
+          <dt>two-part tariff</dt>
+          <dd>단위당 가격 \(w\)와 고정요금 \(T\)를 함께 쓰는 계약이다. 보통 \(w\)를 한계비용 수준으로 낮춰 효율적 수량을 만들고, 고정요금으로 이윤을 회수한다.</dd>
+        </dl>
+      </div>
+
+      <h4>강의 기본형: 상류 1개, 하류 1개</h4>
+      <div class="formula mathjax-formula" data-raw="수요 Q(p)=a-bp
+상류 MC=c, 하류 비용 0
+상류가 도매가격 w 설정
+하류가 소매가격 p 설정">
+<div class="formula-note">수요 Q(p)=a-bp</div>
+<div class="formula-note">상류 MC=c, 하류 비용 0</div>
+<div class="formula-note">상류가 도매가격 w 설정</div>
+<div class="formula-note">하류가 소매가격 p 설정</div>
+</div>
+
+      <p>하류는 w를 비용처럼 보고 p를 고른다.</p>
+      <div class="formula mathjax-formula" data-raw="하류 이윤:
+πD=(p-w)(a-bp)
+
+전개:
+πD = ap - aw - bp² + bwp
+미분:
+a - 2bp + bw = 0
+p(w) = (a+bw)/(2b)">
+<div class="formula-note">하류 이윤:</div>
+<div class="formula-line">\(\pi_{D}=(p-w)(a-bp)\)</div>
+<div class="formula-gap"></div>
+<div class="formula-note">전개:</div>
+<div class="formula-line">\(\pi_{D} = ap - aw - bp^2 + bwp\)</div>
+<div class="formula-note">미분:</div>
+<div class="formula-line">\(a - 2bp + bw = 0\)</div>
+<div class="formula-line">\(p(w) = (a+bw)/(2b)\)</div>
+</div>
+
+      <p>상류는 이 반응을 예상하고 w를 고른다.</p>
+      <div class="formula mathjax-formula" data-raw="하류 수요:
+Q = a - b p(w)
+  = a - b[(a+bw)/(2b)]
+  = a - (a+bw)/2
+  = (a-bw)/2
+
+상류 이윤:
+πU=(w-c)(a-bw)/2
+
+미분:
+a - 2bw + bc = 0
+w* = a/(2b) + c/2">
+<div class="formula-note">하류 수요:</div>
+<div class="formula-line">\(Q = a - b p(w)\)</div>
+<div class="formula-line">\(= a - b[(a+bw)/(2b)]\)</div>
+<div class="formula-line">\(= a - (a+bw)/2\)</div>
+<div class="formula-line">\(= (a-bw)/2\)</div>
+<div class="formula-gap"></div>
+<div class="formula-note">상류 이윤:</div>
+<div class="formula-line">\(\pi_{U}=(w-c)(a-bw)/2\)</div>
+<div class="formula-gap"></div>
+<div class="formula-note">미분:</div>
+<div class="formula-line">\(a - 2bw + bc = 0\)</div>
+<div class="formula-line">\(w* = a/(2b) + c/2\)</div>
+</div>
+
+      <div class="formula mathjax-formula" data-raw="p* = p(w*) = 3a/(4b) + c/4
+
+수직통합 독점가격:
+max_p (p-c)(a-bp)
+FOC: a - 2bp + bc = 0
+pM = a/(2b) + c/2
+
+p* - pM = (a-bc)/(4b) &gt; 0">
+<div class="formula-line">\(p* = p(w*) = 3a/(4b) + c/4\)</div>
+<div class="formula-gap"></div>
+<div class="formula-note">수직통합 독점가격:</div>
+<div class="formula-line">\(\max_{p} (p-c)(a-bp)\)</div>
+<div class="formula-line"><span class="formula-label">FOC:</span> \(a - 2bp + bc = 0\)</div>
+<div class="formula-line">\(p_{M} = a/(2b) + c/2\)</div>
+<div class="formula-gap"></div>
+<div class="formula-line">\(p* - p_{M} = (a-bc)/(4b) > 0\)</div>
+</div>
+
+      <div class="box key">
+        <strong>이중 마진화</strong>
+        상류가 w에 마진을 붙이고, 하류가 다시 p에 마진을 붙인다. 하류는 가격을 올릴 때 상류 판매량이 줄어드는 손실을 고려하지 않아 통합독점보다도 가격이 높아진다.
+      </div>
+
+      <h4>HW10 Q2: 하류 Cournot 2개</h4>
+      <div class="formula mathjax-formula" data-raw="P=1-qA-qB
+상류가 wA, wB 제시
+하류 A, B는 Cournot 수량경쟁">
+<div class="formula-line">\(P=1-q_{A}-q_{B}\)</div>
+<div class="formula-note">상류가 \(w_A, w_B\) 제시</div>
+<div class="formula-note">하류 A, B는 Cournot 수량경쟁</div>
+</div>
+
+      <p>수직사슬 전체의 first-best는 전체 이윤을 최대화한다.</p>
+      <div class="formula mathjax-formula" data-raw="max_Q (1-Q)Q
+미분: 1 - 2Q = 0
+Q*=1/2
+대칭이면 qA=qB=1/4
+P*=1/2">
+<div class="formula-line">\(\max_{Q} (1-Q)Q\)</div>
+<div class="formula-line"><span class="formula-label">미분:</span> \(1 - 2Q = 0\)</div>
+<div class="formula-line">\(Q*=\frac{1}{2}\)</div>
+<div class="formula-note">대칭이면 qA=qB=1/4</div>
+<div class="formula-line">\(P*=\frac{1}{2}\)</div>
+</div>
+
+      <p>w가 주어졌을 때 하류기업 i의 문제:</p>
+      <div class="formula mathjax-formula" data-raw="πi=(1-qi-qj-wi)qi
+FOC: 1 - 2qi - qj - wi = 0
+BRi=(1-qj-wi)/2">
+<div class="formula-line">\(\pi_{i}=(1-q_i-q_j-w_i)q_i\)</div>
+<div class="formula-line"><span class="formula-label">FOC:</span> \(1 - 2q_i - q_j - w_i = 0\)</div>
+<div class="formula-line">\(\mathrm{BR}_{i}=(1-q_j-w_i)/2\)</div>
+</div>
+
+      <p>두 BR을 연립하면:</p>
+      <div class="formula mathjax-formula" data-raw="qA(w)= [1 - 2wA + wB]/3
+qB(w)= [1 - 2wB + wA]/3">
+<div class="formula-line">\(q_A(w)= \frac{1 - 2w_A + w_B}{3}\)</div>
+<div class="formula-line">\(q_B(w)= \frac{1 - 2w_B + w_A}{3}\)</div>
+</div>
+
+      <p>상류는 wAqA + wBqB를 최대화한다.</p>
+      <div class="formula mathjax-formula" data-raw="대칭 wA=wB=w라고 두면 FOC에서
+1 - 4w + 2w = 0
+w* = 1/2">
+<div class="formula-note">대칭 \(w_A=w_B=w\)라고 두면 FOC에서</div>
+<div class="formula-line">\(1 - 4w + 2w = 0\)</div>
+<div class="formula-line">\(w* = \frac{1}{2}\)</div>
+</div>
+
+      <div class="formula mathjax-formula" data-raw="qA=qB=[1 - 2(1/2) + 1/2]/3 = 1/6
+Q=1/3
+P=1-Q=2/3">
+<div class="formula-line">\(q_{A}=q_{B}=[1 - 2(\frac{1}{2}) + \frac{1}{2}]/3 = \frac{1}{6}\)</div>
+<div class="formula-line">\(Q=\frac{1}{3}\)</div>
+<div class="formula-line">\(P=1-Q=\frac{2}{3}\)</div>
+</div>
+
+      <div class="box warn">
+        <strong>비교</strong>
+        수직사슬 first-best 가격은 1/2인데, 선형 도매계약 균형 가격은 2/3이다. 하류가 두 기업이어도 수직 외부효과와 이중 마진화가 남는다.
+      </div>
+
+      <div class="box template">
+        <strong>해결책</strong>
+        two-part tariff: w=c로 단위가격을 낮추고 고정요금 T로 이윤을 회수한다. 그러면 하류가 통합기업과 같은 수량을 선택한다.
+      </div>
+    </section>
+
+    <section id="last">
+      <h2>마지막 20분 체크</h2>
+      <div class="checklist">
+        <label><input type="checkbox">Slides10/HW6: 균일가격은 구간별 후보를 비교한다.</label>
+        <label><input type="checkbox">Slides11/HW7: 메뉴가격은 IR_L과 IC_H가 핵심이다.</label>
+        <label><input type="checkbox">Slides12/HW8: 담합은 πC ≥ (1-δ)πD + δπP를 풀면 된다.</label>
+        <label><input type="checkbox">Slides13: RS는 호황 가격전쟁, GP는 불황 뒤 처벌이다.</label>
+        <label><input type="checkbox">Slides14/HW9: 합병은 이윤성 기준과 소비자후생 기준이 다르다.</label>
+        <label><input type="checkbox">Slides15/HW10 Q1: blockade는 왜곡 없이 진입 불가, deterrence는 왜곡해서 진입 억지.</label>
+        <label><input type="checkbox">Slides16/HW10 Q2: 선형 도매가격은 최종가격을 너무 높인다.</label>
+      </div>
+
+      <div class="box danger">
+        <strong>절대 금지 오답</strong>
+        "가격차별은 항상 소비자에게 나쁘다", "고타입 수량이 왜곡된다", "합병이 이윤성이면 소비자후생도 오른다", "limit pricing은 단순 저가격 약속이다"라고 쓰면 위험하다.
+      </div>
+    </section>
+
+    <footer>
+      작성 기준: Final Exam 강의 슬라이드 Slides10-16, 예제 HW6Sol-HW10Sol. 5시간 압축 학습용으로 중복 예제는 제외하고 대표 유형만 남겼다.
+    </footer>
+  </main>
+</div>
+</body>
+</html>
